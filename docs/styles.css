@@ -2,47 +2,47 @@
     padding: 0;
     margin: 0;
 }
+.telex-regular {
+    font-family: "Telex", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
 nav {
     display: flex;
     justify-content: space-between;
-    width: 100%;
-    padding: 10px;
+    padding: 1em;
     background-color: #333;
     overflow: auto;
 }
-#parent{
-    text-align: left;
+#title-header{
     vertical-align: middle;
-    background-color: aqua;
+    font-size: 16pt;
     color: white;
     float:left;
     position: relative;
 
 }
-#child{
-    position: absolute;
-    bottom: 10px;
-    width: 200px;
-}
 nav ul {
+    display: flex;
     margin: 0;
     padding: 0;
     list-style: none;
-    padding: 1em;
+    
 }
 
 nav ul li {
     float: left;
-    width: 25%;
     text-align: center;
 }
 
 nav ul li a {
-    display: flex;
+    text-align: center;
     justify-content: space-between;
     padding: 1em;
     text-decoration: none;
     color: white;
+    font-size: 14pt;
 }
 .image-container {
     position: relative;
