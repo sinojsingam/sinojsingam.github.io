@@ -2,60 +2,50 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Telex&display=swap" rel="stylesheet">
+    <title>Sinoj's ePortfolio</title>
+    <link rel="stylesheet" href="./docs/styles.css">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
 </head>
 <body>
-    <nav>
-        <!-- <div class="image-container">
-            <img id="headerImage" src="../maps_images/SinojSingam_series.gif" alt="Description of image">
-            <div class="overlay"></div>
-        </div> -->
-        <div id="parent">
-            <h1 id="title-header" class="telex-regular">HEADER</h1> 
+    <!-- navbar-->
+    <nav class="navbar">
+        <div class="nav-menu">
+            <div class="nav-title poiret-one-regular"><a id="titleNav" class="un" href="./index.html">Sinoj's eportfolio!</a></div>
+            <div class="nav-child un">CV</div>
+            <div class="dropdown nav-child dropbtn un">
+                Projects
+                <div class="dropdown-content">
+                  <a href="#">Link 1</a>
+                  <a href="#">Link 2</a>
+                  <a href="#">Link 3</a>
+                </div>
+            </div>
+            <div class="nav-child un">Contact</div>
         </div>
-        <ul class="telex-regular">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">About</a></li>
-        </ul>
     </nav>
 
-    <main>
-        <div class="full-screen">
-            <div class="content">
-              <!-- Your content goes here -->
+    <div id="page-wrapper">
+        <div id="intro">
+            <div>
+                <h1 id="welcome">Welcome to my ePortfolio</h1>
             </div>
-          </div>
-          
-          <div class="next-div">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl nec aliquam tincidunt, velit nunc tincidunt nunc, vitae tincidunt nunc erat at mauris.</p>
-          </div>
-        <section>
-            <h2>About Me</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl nec aliquam tincidunt, velit nunc tincidunt nunc, vitae tincidunt nunc erat at mauris.</p>
-        </section>
-
-        <section>
-            <h2>My Projects</h2>
-            <ul>
-                <li>Project 1</li>
-                <li>Project 2</li>
-                <li>Project 3</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Contact Me</h2>
-            <p>Email: example@example.com</p>
-            <p>Phone: 123-456-7890</p>
-        </section>
-    </main>
+            <div
+                <p class="montserrat-font">Take a look at my accomplishments as a GIS achievements</p>
+            </div>
+        </div>
+        <div id="profile">
+            <div class="title">
+                <h1 class="title">A little about me</h1>
+            </div>
+            <div class="text">
+                <p class="text">My passion for acquiring technical prowess in the usage of programming to produce geospatial workflows and the analysis of data led me to unlock invaluable opportunities. From being able to intern at the Lebanese National Center for Remote Sensing to receiving an Erasmus+ (EJMD) scholarship for the GEM program, I am capable of making strategic decisions based on data and scientific precedence.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Scripts -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="script.js"></script>
+    <script src="./docs/script.js"></script>
     <footer>
         <p>&copy; 2022 My Portfolio. All rights reserved.</p>
     </footer>
