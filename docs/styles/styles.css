@@ -14,7 +14,16 @@
   font-weight: 300;
   font-style: normal;
 }
+
+.title{
+    font-family: "Poiret One", sans-serif;
+    font-size: 18pt;
+    font-weight: 400;
+    padding: 1.5em;
+}
+
 :root{
+    /* COLORS */
     --color-1: #F06449;
 	--color-2: #EBEBEB;
     --color-2-light: #ebebeb90;
@@ -24,6 +33,8 @@
     --color-6: #5BC3EB;
     --color-text: #36382E;
     --color-text-light: #36382ee7;
+    /* HEIGHT OF SECTIONS */
+    --intro-height: 18em;
 }
 /* ====================================================================
  * # CSS RESET
@@ -53,46 +64,76 @@
 /* ====================================================================
  * # GLOBAL STYLES
  * -------------------------------------------------------------------- */
-#page-wrapper{
-    display: flex;
-    flex-direction: column;
-}
-.title{
-    font-family: "Poiret One", sans-serif;
-    font-size: 18pt;
-    font-weight: 400;
-    padding: 0.5em;
-}
-#page-wrapper > div {
-    display: flex;
-    position: relative;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    height: 30em;
-    text-align: center;
-	margin-bottom: 0;
-	height : 24em;
-    padding-left: 2em;
-    padding-right: 2em;
+
+.wrapper{
+    padding: 0.5em 1.5em 1.5em 0.5em;
 }
 
-#intro{
+
+#s-intro{
+    display: flex;
+    height : var(--intro-height);
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
     font-family: "Poirot One", sans-serif;
     background-color: var(--color-3);
+    background: url("../../../maps_images/points1.PNG");
+    background-size: cover;
+
 
 }
 
-#profile{
+#s-profile{
+    height: 15em;
+    background-color: var(--color-1);
+}
+
+.section-title{
+    font-family:  "Poiret One", sans-serif;
+    position: absolute;
+    left: 45%;
+    text-align: center;
+    display: block;
+    font-weight: 800;
+    background-color: inherit;
+    padding: 0.5em 1.5em 1.5em 1.5em;
+    width: 4.5em;
+}
+
+.s-container{
+    display: flex;
     flex-direction: row;
 }
+
 .text{
     font-family: "Montserrat", sans-serif;
     font-weight: 300;
     text-align: justify;
+    align-content: center;
+}
+#s-skills{
+    background-color: var(--color-2);
+}
+
+.skill-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 
 }
+
+/* ====================================================================
+ * # SECTION TITLE LOCATIONS
+ * -------------------------------------------------------------------- */
+#profile-title {
+    top: calc(var(--intro-height));
+}
+
+#skill-title {
+    top: 35em;
+}
+
 /* ====================================================================
  * # NAV BAR
  * -------------------------------------------------------------------- */
@@ -105,6 +146,7 @@
     transform: translate(-50%, -50%);
     font-family: "Poirot One", sans-serif;
     animation: slideInFromTop 0.5s ease-out forwards;
+    
 }
 
 .nav-menu {
@@ -118,6 +160,7 @@
     box-shadow: inset 0px 0px 0px 1px rgba(103, 103, 103, 0.083);
     height: 2.5em;
     z-index: 1;
+    background-color: #c5c5c558;
 }
 
 .nav-title{
@@ -127,7 +170,7 @@
     font-size: 14pt;
 }
 
-.nav-child a{
+.nav-child > a{
     position: relative;
     display: block;
     font-family: "Montserrat", sans-serif;
@@ -137,6 +180,7 @@
     padding: 0.5em;
     padding-bottom: 0.8em;
     z-index: 9999;
+    min-width: max-content;
 }
 .nav-child:hover {
     background-color: var(--color-2-light);
@@ -144,7 +188,7 @@
     cursor: pointer;
     transition: 0.3s;
 }
-.nav-title a{
+.nav-title > a{
     color: inherit;
     text-decoration: none;
     font-size: 18pt;
@@ -167,7 +211,7 @@
 
 }
 
-.dropdown-content a {
+.dropdown-content > a {
     color: var(--color-2);
     padding: 12px 16px;
     text-decoration: none;
@@ -185,15 +229,17 @@
 
 
 
-footer{
-    align-items: center;
-}
+
 footer p {
     font-family: 'Courier New', Courier, monospace;
-    font-size: 5pt;
+    font-size: 8pt;
 }
 
-
+.downarrow{
+    display: inline-block;
+    color:#8c8c8c;
+}
+.dropdown:hover .downarrow{rotate: -180deg; transition: 0.3s;}
 /* ====================================================================
  * # ANIMATIONS
  * # Highlight and navbar slide down
