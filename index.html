@@ -10,28 +10,30 @@
 <body>
     <!-- navbar-->
     <nav class="navbar">
-        <div class="nav-menu">
-            <div class="nav-title un"><p>Sinoj's <br>eportfolio</p></div>
-            <div class="nav-child un"> <a href="#">CV</a></div>
-            <div class="dropdown nav-child un">
-                <a class="" href="#">Projects <div class="downarrow">&#x2304</div></a>
-                <div class="dropdown-content">
-                  <a href="#">Link 1</a>
-                  <a href="#">Link 2</a>
-                  <a href="#">Link 3</a>
+        <div class="nav-wrapper">
+            <div class="nav-title"><a title="Home" class="un" href="./index.html">Sinoj's eportfolio</a></div>
+            <div class="nav-menu">
+                <div class="nav-child"> <a class="un" href="resume.html">Resumé</a></div>
+                <div class="dropdown nav-child un">
+                    <a class="" href="#">Projects <div class="downarrow">&#x2304</div></a>
+                    <div class="dropdown-content">
+                      <a href="#">Link 1</a>
+                      <a href="#">Link 2</a>
+                      <a href="#">Link 3</a>
+                    </div>
                 </div>
+                <div class="nav-child un"><a href="./contact.html">Contact</a></div>
             </div>
-            <div class="nav-child un"><a href="#">Contact</a></div>
         </div>
     </nav>
 
     <div id="page-wrapper">
         <div id="s-intro" class="wrapper">
             <div>
-                <h1 id="welcome">Welcome to my ePortfolio</h1>
+                <h1 id="welcome">Welcome to my ePortfolio!</h1>
             </div>
-            <div
-                <p class="montserrat-font">Take a look at my accomplishments as a <mark>GIS analyst and developer</mark></p>
+            <div id="welcome-text">
+                <p class="montserrat-font">An online platform where you can view my most significant bodies of work as a <mark>GIS analyst and developer</mark></p>
             </div>
         </div>
         <div id="s-profile"  class="wrapper">
@@ -52,21 +54,22 @@
                     <h1>What I've picked up along the way</h1>
                 </div>
                 <div class="skills skill-item">
-                    <h2>Eget mattis at, laoreet vel et velit aliquam diam ante, aliquet sit amet vulputate et magna feugiat laoreet vel velit lorem.</h2>
+                    <h2>I have gained technical proficiency with industry standard applications throughout my academic and professional experience.</h2>
                 </div>
             </div>
             <div class="skill-grid">
-                <div class="skill-grid-item" id="grid-css"><img class="skill-images" src="docs/assets/icons/qgis.svg" alt="QGIS logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" id="esri-logo" src="docs/assets/icons/esri.svg" alt="ESRI logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/github.svg" alt="Github logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/python.svg" alt="Python logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/gee.svg" alt="Google Earth Engine logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/r-proj.svg" alt="R Project logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/html5.svg" alt="HTML5 logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/css3.svg" alt="CSS styling logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/javascript.svg" alt="JavaScript logo"></div>
-                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/nodejs.svg" alt="Node JS logo"></div>
+                <div class="skill-grid-item" id="skill-grid-item-1"><img class="skill-images" src="docs/assets/icons/qgis.svg" alt="QGIS logo" title="QGIS"></div>
+                <div class="skill-grid-item" id="skill-grid-item-2"><img class="skill-images" id="esri-logo" src="docs/assets/icons/esri.svg" alt="ESRI logo" title="ESRI ArcGIS"></div>
+                <div class="skill-grid-item" id="skill-grid-item-3"><img class="skill-images" src="docs/assets/icons/github.svg" alt="Github logo" title="Git/Github"></div>
+                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/python.svg" alt="Python logo" title="Python"></div>
+                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/gee.svg" alt="Google Earth Engine logo" title="Google Earth Engine"></div>
+                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/r-proj.svg" alt="R Project logo" title="R/RStudio"></div>
+                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/html5.svg" alt="HTML5 logo" title="HTML"></div>
+                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/css3.svg" alt="CSS styling logo" title="CSS"></div>
+                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/javascript.svg" alt="JavaScript logo" title="JavaScript"></div>
+                <div class="skill-grid-item"><img class="skill-images" src="docs/assets/icons/nodejs.svg" alt="Node JS logo" title="NodeJS routing"></div>
             </div>
+            <div class="divider"></div>
             <div class="soft-skills">
                 <div class="logo1"><img class="skill-images" src="docs/assets/icons/comm.svg" alt="Communication and team building graphic"></div>
                 <div class="text1">
@@ -90,7 +93,7 @@
     <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
     <script src="./docs/scripts/main.js"></script>
     <footer>
-        <p>Built and designed by me</p>
+        <p>2024. Proudly built and designed by me.</p>
     </footer>
 </body>
 </html>

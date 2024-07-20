@@ -22,12 +22,18 @@
     font-weight: 900;
     /* padding: 1.5em; */
 }
-
+.text{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    text-align: justify;
+    align-content: center;
+}
 :root{
     /* COLORS */
     --color-1: #F06449;
 	--color-2: #EBEBEB;
     --color-2-light: #ebebeb90;
+    --color-2-divider: #C0C0C0;
 	--color-3: #C0C0C0;
     --color-4: #3A6EA5;
     --color-5: #004E98;
@@ -67,13 +73,16 @@
  * -------------------------------------------------------------------- */
 
 .wrapper{
-    padding: 0.5em 1.5em 1.5em 0.5em;
+    padding: 0.5em 1.5em 0.5em 1.5em;
 }
 
+/* ====================================================================
+ * # INTRODUCTION
+ * -------------------------------------------------------------------- */
 
 #s-intro{
     display: flex;
-    height : var(--intro-height);
+    height : 14em;
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -83,23 +92,19 @@
     background-size: cover;
 }
 
+#welcome-text{
+    padding: 0.5em 2em 0em 2em;
+}
+
+/* ====================================================================
+ * # PROFILE SECTION
+ * -------------------------------------------------------------------- */
+
 #s-profile{
     height: auto;
     background-color: var(--color-1);
     padding: 1.5em;
     padding-bottom: 3.5em;
-}
-
-.section-title{
-    font-family:  "Poiret One", sans-serif;
-    position: absolute;
-    left: 45%;
-    text-align: center;
-    display: block;
-    font-weight: 800;
-    background-color: inherit;
-    padding: 0.5em 1.5em 1.5em 1.5em;
-    width: 4.5em;
 }
 
 .s-container{
@@ -109,12 +114,11 @@
 .profile-title{
     padding: 1em;
 }
-.text{
-    font-family: "Montserrat", sans-serif;
-    font-weight: 300;
-    text-align: justify;
-    align-content: center;
-}
+
+/* ====================================================================
+ * # SKILLS SECTION
+ * -------------------------------------------------------------------- */
+
 
 #s-skills{
     background-color: var(--color-2);
@@ -125,7 +129,9 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 1.5em;
+    /* align-content: center; */
+    /* justify-content: center; */
+    padding: 1.5em 1.5em 1.5em 1.5em;
 }
 .skills{
     padding-top: 10px;
@@ -133,11 +139,12 @@
 }
 .skill-grid {
     display: inline-grid;
-    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-    /* grid-template: auto / auto auto auto; */
+    /* grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); */
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
     width: 100%;
     padding: 10px;
     gap: 5px;
+    justify-content: stretch;
 }
 .skill-grid-item {
     padding: 10px;
@@ -163,8 +170,17 @@
     justify-content: center;
 }
 .text1, .text2{
-
-    border-bottom: 1px solid #C0C0C0;
+    position: relative;
+}
+.text1:after, .text2:after {
+    content: '';
+    position: absolute;
+    width: calc(100% - 100px);
+    height: 1px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    background: var(--color-2-divider);
 }
 .text1, .text2, .text3 {
     padding: 10px;
@@ -196,57 +212,96 @@
     grid-column: 2;
     grid-row: 3;
 }
+
+/* grid descriptors */
+
+#skill-description-1{
+    /* display: none; */
+    justify-content: center;
+    /* align-items: center; */
+    align-content: center;
+    height: 5px;
+}
+#skill-grid-item-1:hover + #skill-description-1{
+    display: block;
+
+    
+}
 /* ====================================================================
- * # SECTION TITLE LOCATIONS
+ * # SECTION TITLE & DIVIDER
  * -------------------------------------------------------------------- */
+ .section-title{
+    font-family:  "Poiret One", sans-serif;
+    position: absolute;
+    left: 45%;
+    text-align: center;
+    display: block;
+    font-weight: 800;
+    background-color: inherit;
+    padding: 0.5em 1.5em 1.5em 1.5em;
+    width: 4.5em;
+}
+
 #profile-title {
-    top: 18em;
+    top: 16em;
 }
 
 #skill-title {
-    top: 31em;
+    top: 30.5em;
 }
 .skill-images{
     height: 50px;
     width: 50px;
 }
 
+.divider{
+    display: block;
+    border-bottom: 1px solid var(--color-2-divider);
+    padding: 10px;
+    margin: 0em 2em 0em 2em;
+}
+
+
 /* ====================================================================
  * # NAV BAR
  * -------------------------------------------------------------------- */
 
 .navbar {
-    position: absolute;
-    z-index: 4;
-    top: 10%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    margin-top: 0;
     font-family: "Poirot One", sans-serif;
-    animation: slideInFromTop 0.5s ease-out forwards;
+    /* animation: slideInFromTop 4.5s ease-out forwards; */
     
 }
-
-.nav-menu {
+.nav-wrapper{
     display: flex;
-    justify-content: center;
-    padding: 0.8em;
-    align-items: center;
-    border: 1.5px solid var(--color-1);
-    font-size: 10pt;
-    border-radius: 0.45em;
-    box-shadow: inset 0px 0px 0px 1px rgba(103, 103, 103, 0.083);
-    height: 2.5em;
-    z-index: 1;
+    justify-content: flex-start;
     background-color: #c5c5c558;
+    box-shadow: inset 0px 0px 0px 1px rgba(103, 103, 103, 0.083);
+    border-bottom: var(--color-1) 1px solid;
+    padding-top: 1em;
+    padding-bottom: 0.2em;
+}
+.nav-title{
+    margin-left: 1.2em;
+}
+.nav-menu {
+    flex-grow: 2;/* makes this cell larger */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 10pt;
+    z-index: 1;
 }
 
-.nav-title{
+.nav-title > a{
     font-family: "Poiret One", sans-serif;
     font-weight: 600;
-    margin-right: 0.8em;
-    font-size: 14pt;
+    font-size: 12pt;
 }
+.nav-child {
+    margin: 0em 4em 0em 0.5em;
 
+}
 .nav-child > a{
     position: relative;
     display: block;
@@ -254,10 +309,9 @@
     text-decoration: none;
     color: var(--color-text);
     transition: 0.1s;
-    padding: 0.5em;
-    padding-bottom: 0.8em;
     z-index: 9999;
     min-width: max-content;
+    font-size: 10pt;
 }
 .nav-child:hover {
     background-color: var(--color-2-light);
@@ -275,7 +329,7 @@
     text-shadow:1px 0px 0px var(--color-text);
     cursor: pointer;
 }
-
+/* dropdown list */
 .dropdown-content {
     display: none;
     position: absolute;
@@ -305,12 +359,6 @@
 .dropdown:hover .dropbtn {background-color: var(--color-text); color: var(--color-2);}
 
 
-
-
-footer p {
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 8pt;
-}
 
 .downarrow{
     display: inline-block;
@@ -367,4 +415,15 @@ mark{
     to {
       background-position: 0 0;
     }
-  }
+}
+
+/* ====================================================================
+ * # FOOTER
+ * -------------------------------------------------------------------- */
+footer {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: var(--color-6);
+    padding: 3em 0em 5em 0em;
+    font-size: 8pt;
+    text-align: center;
+}
