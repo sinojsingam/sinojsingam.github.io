@@ -12,11 +12,12 @@
     --color-6: #5BC3EB;
     --color-text: #36382E;
     --color-text-light: #36382ee7;
+    --color-cv-bg: rgb(255, 254, 247)
 }
 
 
 .page-wrapper{
-    padding:0.5em;
+    /* padding:0.5em; */
     font-family: "Montserrat", sans-serif;
 }
 .content-wrapper{
@@ -24,10 +25,26 @@
     grid-template-columns: 0.15fr 1fr;
 }
 
-.sidenav{
+.side-nav{
+    position: relative;
     padding-top: 2px;
     padding-left: 1px;
     padding-right: 10px;
+    overflow: hidden;
+    /* background: url(../../../maps_images/slope.png);
+    background-size: cover;
+    background-position: center;  */
+}
+.side-nav img {
+    /* width: 150px; */
+    height: 100%;
+    position: absolute;
+    z-index: -9999;
+    /* top: 50px;*/
+    top:-40px;
+    left: -100px;
+    rotate: -20deg;
+   
 }
 
 .main{
@@ -41,7 +58,7 @@
 .section-main{
     width: 100%;
     height: 100%;
-    background-color: rgb(255, 254, 247);
+    background-color: var(--color-cv-bg);
     /* border: 1px solid red; */
     border-left: 1px solid var(--color-2-divider);
 }
@@ -125,7 +142,7 @@
   }
 
 /* ====================================================================
-=====Side Bar  */
+=====Progress section  */
 
 /* Language section */
 
@@ -164,7 +181,7 @@
 .progress-text {
     position: absolute;
     font-size: 10px;
-    font-weight: bold;
+    font-weight: regular;
     color: var(--color-text);
     z-index: 5;
 }
@@ -174,7 +191,7 @@
     width: 80px;
     height: 80px;
     border-radius: 50%;
-    background-color: rgb(255, 254, 247);
+    background-color: var(--color-cv-bg);
     z-index: 2;
 }
 
