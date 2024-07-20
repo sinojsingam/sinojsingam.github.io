@@ -21,7 +21,7 @@
 }
 .content-wrapper{
     display: grid;
-    grid-template-columns: 0.15fr 0.85fr;
+    grid-template-columns: 0.15fr 1fr;
 }
 
 .sidenav{
@@ -129,21 +129,52 @@
 
 /* Language section */
 
-.language-level{
-    background-color: #cecece;
-}
-.level{
-    height: 10px;
-    background-color: #004E98;
-}
-.languages-section{
-    padding: 0.5em;
-    border-bottom: 1px solid var(--color-2-divider);
+.language-wrapper{
+    display: flex;
+    font-size: 10pt;
+    justify-content: space-between;
+    text-align: center; 
 }
 
-.languages p {
-    font-size: 10pt;
+.progress-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
-.language{
-    margin-top: 0.5em;
+
+.top-text {
+    position: absolute;
+    top: -30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
 }
+
+.progress-circle {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-text {
+    position: absolute;
+    font-size: 10px;
+    font-weight: bold;
+    color: var(--color-text);
+    z-index: 5;
+}
+
+.progress-border {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgb(255, 254, 247);
+    z-index: 2;
+}
+
