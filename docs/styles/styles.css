@@ -291,6 +291,8 @@
     justify-content: flex-end;
     font-size: 10pt;
     z-index: 1;
+    width: max-content;
+    height: 100%;
 }
 
 .nav-title > a{
@@ -299,12 +301,17 @@
     font-size: 12pt;
 }
 .nav-child {
-    margin: 0em 4em 0em 0.5em;
-
+    /* border-bottom: 2px solid var(--color-1); */
+    width: max-content;
+    /* margin: 0em 4em 0em 0.5em; */
+    margin: 0.5em;
+    
+    
 }
 .nav-child > a{
     position: relative;
     display: block;
+    background-color: none;
     font-family: "Montserrat", sans-serif;
     text-decoration: none;
     color: var(--color-text);
@@ -312,19 +319,25 @@
     z-index: 9999;
     min-width: max-content;
     font-size: 10pt;
+    margin: 0.5em;
+
 }
+
 .nav-child:hover {
     background-color: var(--color-2-light);
     border-radius: 0.3em;
     cursor: pointer;
     transition: 0.3s;
 }
+
 .nav-title > a{
     color: inherit;
     text-decoration: none;
     font-size: 18pt;
 }
-
+.nav-active > a{
+    border-radius: 0.3em;
+}
 .nav-title:hover{
     text-shadow:1px 0px 0px var(--color-text);
     cursor: pointer;
@@ -370,7 +383,7 @@
  * # Highlight and navbar slide down
  * -------------------------------------------------------------------- */
 .un {
-    display: inline-block;
+    /* display: inline-block; */
     background-image: linear-gradient(var(--color-6) 0 0);
     background-position: 0 100%; /*OR bottom left*/
     background-size: 0% 2px;
