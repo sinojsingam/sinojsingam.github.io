@@ -403,6 +403,13 @@
 }
 
 .dropdown:hover .nav-downarrow{rotate: -180deg; transition: 0.3s;}
+
+.project-name-active{
+    background-color: var(--color-4);
+    font-weight: 700;
+}
+
+
 /* ====================================================================
  * # ANIMATIONS
  * # Highlight and navbar slide down
