@@ -12,25 +12,28 @@
     <!-- navbar-->
     <nav class="navbar">
         <div class="nav-wrapper">
-            <div class="nav-title"><a title="Home" class="un" href="./index.html">Sinoj's eportfolio</a></div>
+            <div class="nav-title"><a title="Home" class="nav-link un" href="./index.html">Sinoj's eportfolio</a></div>
             <div class="nav-menu">
-                <div class="nav-child" style="border-bottom: 2px solid #5BC3EB; border-radius: 0.3em;"> <a class="" href="#">Resumé</a></div>
+                <div class="nav-child nav-link-active"> <a class="nav-link" href="#">Resumé</a></div>
                 <div class="dropdown nav-child un">
-                    <a class="" href="#">Projects <div class="downarrow">&#x2304</div></a>
+                    <div class="projects-wrapper">
+                        <a class="projects-button-item nav-link">Projects</a>
+                        <div class="nav-downarrow projects-button-item"><img src="docs/assets/icons/downarrow.svg" alt="down arrow"></div>
+                    </div>
                     <div class="dropdown-content">
                       <a href="#">Link 1</a>
                       <a href="#">Link 2</a>
                       <a href="#">Link 3</a>
                     </div>
                 </div>
-                <div class="nav-child un"><a href="./contact.html">Contact</a></div>
+                <div class="nav-child un"><a class="nav-link" href="./contact.html">Contact</a></div>
             </div>
         </div>
     </nav>
     <div class="page-wrapper">
         <div class="content-wrapper">
             <div class="side-nav">
-                <img src="../../maps_images/slope.png">
+                <img src="docs/assets/cover_images/slope.png">
             </div>
             <div class="main">
                 <div class="section-main education">
@@ -78,7 +81,7 @@
                                 <div class="collapsible un">
                                     <div class="work-title">
                                         <div class="place-title">GIS Developer</div>
-                                        <p class="downarrow">&#x2304</p>
+                                        <div class="downarrow"><img src="docs/assets/icons/downarrow.svg" alt="down arrow"></div>
                                     </div>
                                     <div class="place-subtitle">
                                         <p>Positium, Tartu, Estonia</p>
@@ -100,7 +103,7 @@
                                 <div class="collapsible un">
                                     <div class="work-title">
                                         <div class="place-title">Junior GIS analyst</div>
-                                        <p class="downarrow">&#x2304</p>
+                                        <p class="downarrow"><img src="docs/assets/icons/downarrow.svg" alt="down arrow"></p>
                                     </div>
                                     <div class="place-subtitle">
                                         <p>National Center for Remote Sensing (CNRS-L), Mansourieh, Lebanon </p>

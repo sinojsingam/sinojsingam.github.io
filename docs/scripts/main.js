@@ -7,12 +7,12 @@ for (i = 0; i < coll.length; i++) {
   coll[i].addEventListener("click", function() {
     this.classList.toggle("active");
     //rotate arrow
-    p = this.querySelector(".work-title p");
-    if (p.style.rotate === "-180deg") {
-      p.style.rotate = "0deg";
+    downarrow = this.querySelector(".work-title img");
+    if (downarrow.style.rotate === "-180deg") {
+      downarrow.style.rotate = "0deg";
     } else {
-      p.style.transition = "0.3s";
-      p.style.rotate = "-180deg";
+      downarrow.style.transition = "0.3s";
+      downarrow.style.rotate = "-180deg";
     }
     var content = this.nextElementSibling;
     if (content.style.maxHeight){

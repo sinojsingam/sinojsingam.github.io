@@ -11,18 +11,21 @@
     <!-- navbar-->
     <nav class="navbar">
         <div class="nav-wrapper">
-            <div class="nav-title"><a title="Home" class="un" href="./index.html">Sinoj's eportfolio</a></div>
+            <div class="nav-title"><a title="Home" class="nav-link un" href="./index.html">Sinoj's eportfolio</a></div>
             <div class="nav-menu">
-                <div class="nav-child"> <a class="un" href="resume.html">Resumé</a></div>
+                <div class="nav-child un"> <a class="nav-link" href="#">Resumé</a></div>
                 <div class="dropdown nav-child un">
-                    <a class="" href="#">Projects <div class="downarrow">&#x2304</div></a>
+                    <div class="projects-wrapper">
+                        <a class="projects-button-item nav-link">Projects</a>
+                        <div class="nav-downarrow projects-button-item"><img src="docs/assets/icons/downarrow.svg" alt="down arrow"></div>
+                    </div>
                     <div class="dropdown-content">
                       <a href="#">Link 1</a>
                       <a href="#">Link 2</a>
                       <a href="#">Link 3</a>
                     </div>
                 </div>
-                <div class="nav-child un"><a href="./contact.html">Contact</a></div>
+                <div class="nav-child un"><a class="nav-link" href="./contact.html">Contact</a></div>
             </div>
         </div>
     </nav>
