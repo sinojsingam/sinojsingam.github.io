@@ -31,14 +31,23 @@
     padding-left: 1px;
     padding-right: 10px;
     overflow: hidden;
+    
+}
+.blank{
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    background-color: white;
+    left: -10px;
+
 }
 .side-nav img {
     height: 100%;
     position: absolute;
     z-index: -9999;
-    top:-40px;
-    left: -100px;
-    rotate: -25deg;
+    top:-50px;
+    left: -50px;
+    rotate: -22deg;
    
 }
 
