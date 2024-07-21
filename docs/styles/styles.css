@@ -375,6 +375,7 @@
 }
 .nav-link-active{
     border-bottom: 2px solid #5BC3EB;
+    border-radius: 0.3em;
 }
 /* Change color of dropdown links on hover */
 .dropdown-content a:hover {background-color: var(--color-2); color: var(--color-text); cursor: pointer;}
