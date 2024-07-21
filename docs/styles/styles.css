@@ -81,20 +81,22 @@
  * -------------------------------------------------------------------- */
 
 #s-intro{
-    display: flex;
-    height : 14em;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-family: "Poirot One", sans-serif;
     background-color: var(--color-3);
     background: url("../assets/cover_images/contour_lines.png");
     background-size: cover;
-    /* background-position: center; */
     background-position: 60px 130px;
 }
 
+.intro-wrapper{
+    display: flex;
+    flex-direction: column;
+    height : 14em;
+    align-items: center;
+    justify-content: center;
+}
+
 #welcome-text{
+    font-family: "Poirot One", sans-serif;
     padding: 0.5em 2em 0em 2em;
 }
 
@@ -226,8 +228,6 @@
 }
 #skill-grid-item-1:hover + #skill-description-1{
     display: block;
-
-    
 }
 /* ====================================================================
  * # SECTION TITLE & DIVIDER
@@ -235,7 +235,7 @@
  .section-title{
     font-family:  "Poiret One", sans-serif;
     position: absolute;
-    left: 45%;
+    left: 43.5%;
     text-align: center;
     display: block;
     font-weight: 800;
@@ -406,7 +406,7 @@
 
 .project-name-active{
     background-color: var(--color-4);
-    font-weight: 700;
+    font-weight: 600;
 }
 
 
