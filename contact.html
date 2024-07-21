@@ -12,28 +12,45 @@
     <!-- navbar-->
     <nav class="navbar">
         <div class="nav-wrapper">
-            <div class="nav-title"><a title="Home" class="nav-link un" href="./index.html">Sinoj's eportfolio</a></div>
+            <div class="nav-title">
+                <a title="Home" class="nav-link un" href="./index.html">Sinoj's eportfolio</a>
+            </div>
             <div class="nav-menu">
-                <div class="nav-child un"> <a class="nav-link" href="./resume.html">Resumé</a></div>
-                <div class="dropdown nav-child un">
-                    <div class="projects-wrapper">
-                        <a class="projects-button-item nav-link">Projects</a>
-                        <div class="nav-downarrow projects-button-item"><img src="docs/assets/icons/downarrow.svg" alt="down arrow"></div>
-                    </div>
-                    <div class="dropdown-content">
-                      <a href="#">Link 1</a>
-                      <a href="#">Link 2</a>
-                      <a href="#">Link 3</a>
+                <div class="nav-child"> 
+                    <div class="nav-link-wrapper">
+                        <a class="nav-link un" href="./resume.html">Resumé</a>
                     </div>
                 </div>
-                <div class="nav-child nav-link-active"><a class="nav-link" href="./contact.html">Contact</a></div>
+                <div class="nav-child">
+                    <div class="dropdown">
+                        <div class="projects-wrapper nav-link-wrapper">
+                            <a class="projects-button-item nav-link un" id="project-link">Projects</a>
+                            <div class="nav-downarrow projects-button-item"><img src="docs/assets/icons/downarrow.svg" alt="down arrow"></div>
+                        </div>
+                        <div class="">
+                            <div class="dropdown-content">
+                              <a href="#">Forest Degradation</a>
+                              <a href="#">Creating a 15-min city</a>
+                              <a href="#">Accessibility Analysis</a>
+                              <a href="#">Flood modelling</a>
+                              <a href="#">Point cloud classification</a>
+                              <a href="#">Landuse classification</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-child">
+                    <div class="nav-link-wrapper">
+                        <a class="nav-link nav-link-active" href="./contact.html">Contact</a>
+                    </div>
+                </div>
             </div>
         </div>
     </nav>
 
+    <div id="page-wrapper">
 
-
-
+    </div>
         <!-- Scripts -->
     <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
     <script src="./docs/scripts/main.js"></script>

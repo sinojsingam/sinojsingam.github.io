@@ -284,7 +284,8 @@
     background-color: #c5c5c558;
     box-shadow: inset 0px 0px 0px 1px rgba(103, 103, 103, 0.083);
     border-bottom: var(--color-1) 1px solid;
-    padding: 0.5em 0em 0.5em 0em;
+    padding: 0.5em 0em 0.1em 0em;
+    align-items: center;
 }
 .nav-title{
     margin-left: 1.5em;
@@ -292,12 +293,9 @@
 .nav-menu {
     flex-grow: 2;/* makes this cell larger */
     display: flex;
-    align-items: center;
     justify-content: flex-end;
     font-size: 10pt;
     z-index: 1;
-    width: max-content;
-    height: 100%;
     padding-right: 1.5em;
 }
 
@@ -306,14 +304,18 @@
     font-weight: 600;
     font-size: 12pt;
 }
-.nav-child {
-    /* border-bottom: 2px solid var(--color-1); */
-    width: max-content;
-    /* margin: 0em 4em 0em 0.5em; */
-    margin: 0.5em;
-    
-    
+/* Spacing between nav buttons */
+.nav-child{
+    padding-left: 3.5em;
 }
+
+.nav-link{
+    border-bottom: 2px solid transparent;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    padding-bottom: 0.25em;
+}
+
 .nav-link{
     position: relative;
     display: block;
@@ -323,9 +325,7 @@
     color: var(--color-text);
     transition: 0.1s;
     z-index: 9999;
-    min-width: max-content;
     font-size: 10pt;
-    /* margin: 0.1em; */
 
 }
 .dropdown-content > a{
@@ -336,7 +336,7 @@
     border-radius: 0.3em;
     color: var(--color-2);
 }
-.nav-child:hover {
+.nav-link:hover {
     background-color: var(--color-2-light);
     border-radius: 0.3em;
     cursor: pointer;
@@ -348,9 +348,7 @@
     text-decoration: none;
     font-size: 18pt;
 }
-.nav-active > .nav-link{
-    border-radius: 0.3em;
-}
+
 .nav-title:hover{
     text-shadow:1px 0px 0px var(--color-text);
     cursor: pointer;
@@ -365,6 +363,7 @@
     box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
     z-index: 999;
     text-align: center;
+    font-family: "Montserrat", sans-serif;
 
 }
 
@@ -376,13 +375,12 @@
 }
 .nav-link-active{
     border-bottom: 2px solid #5BC3EB;
-    border-radius: 0.3em;
 }
 /* Change color of dropdown links on hover */
 .dropdown-content a:hover {background-color: var(--color-2); color: var(--color-text); cursor: pointer;}
   
   /* Show the dropdown menu on hover */
-.dropdown:hover .dropdown-content {display: block; }
+.dropdown:hover  .dropdown-content {display: block; }
   
 /* Change the background color of the dropdown button when the dropdown content is shown */
 .dropdown:hover .dropbtn {background-color: var(--color-text); color: var(--color-2);}
