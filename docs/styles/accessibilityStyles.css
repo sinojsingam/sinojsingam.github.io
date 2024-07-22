@@ -1,0 +1,33 @@
+.acc-intro-wrapper{
+    background-color: lightblue;
+}
+
+.town-context-wrapper{
+    display: flex;
+    position: relative;
+    justify-content: center;
+}
+.context-title{
+    position: absolute;
+    text-align: right;
+}
+.context-title h1{
+    border-bottom: 1px solid black;
+    padding-bottom: 0.5em;
+}
+.context-title p {padding-top: 0.5em;}
+
+
+
+.country-name{text-align: right;}
+.country-name {top: 20.5%; left: 50.5%; padding-right: 20em;}
+.country-name h1{padding-left: 15em;}
+
+.city-name{text-align: right;}
+.city-name {top: 67.5%; left: 50.5%; padding-right: 20em;}
+.city-name h1{padding-left: 18em;}
+
+.admin-name{
+    position:absolute;
+    border: 2px solid black;
+}

@@ -1,5 +1,6 @@
 
 #s-about-intro{
+    height: 14em;
     color: #606060;
     background: url(../assets/cover_images/group_picture.JPG) no-repeat center center/cover;
 }

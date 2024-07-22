@@ -82,6 +82,7 @@
  * -------------------------------------------------------------------- */
 
 #s-intro{
+    height : 14em;
     background-color: var(--color-3);
     background: url("../assets/cover_images/contour_lines.png");
     background-size: cover;
@@ -94,7 +95,6 @@
 .intro-wrapper{
     display: flex;
     flex-direction: column;
-    height : 14em;
     align-items: center;
     justify-content: center;
 }
@@ -104,6 +104,10 @@
     padding: 0.5em 2em 0em 2em;
 }
 
+.welcome-text-section{
+    font-family: "Poirot One", sans-serif;
+    padding: 0.5em 2em 0em 2em;
+}
 /* ====================================================================
  * # PROFILE SECTION
  * -------------------------------------------------------------------- */
@@ -253,7 +257,7 @@
 }
 
 #skill-title {
-    top: 28.5em;
+    top: 29em;
 }
 .skill-images{
     height: 50px;
@@ -271,7 +275,7 @@
     #skill-title, #profile-title {
         display: none;
     }
-  }
+}
 /* ====================================================================
  * # NAV BAR
  * -------------------------------------------------------------------- */
