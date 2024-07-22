@@ -8,9 +8,14 @@
     background-color: #F06449;
 }
 
-.hobbies-wrapper{
+.hobbies-section{
     background-color: #606060;
     color: aliceblue;
+}
+.hobbies-description{
+    padding-right: 2em;
+    font-size: 12pt;
+
 }
 .color-aliceblue {
     color: aliceblue;
@@ -83,17 +88,38 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     padding: 1.5em;
+    max-height:max-content; 
+    max-width:max-content;
+}
+.hobbies-title{
+    padding: 1.5em;
+}
+.hobbies-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 1.5em;
+    height: 26em;
+    max-height:max-content; 
+    max-width:max-content;
 }
 
+
 #bg-image{
-    margin: 1.5em;
-    background: url(../assets/headshots/presentation.jpeg) no-repeat center center/cover;
+    margin-left: 1.5em;
+    margin-right: 0.5em;
+    background: url(../assets/headshots/presentation.jpeg) no-repeat;
+    background-size: cover;
+    
 }
 
 #skii-image{
-    margin: 1.5em;
-    background: url(../assets/headshots/skiing.jpeg) no-repeat center center/cover;
+    margin-left: 0.5em;
+    margin-right: 0.5em;
+    background: url(../assets/headshots/skiing.jpeg) no-repeat ;
+    background-size: cover;
+    background-position: 0px -86px;
 }
+
 #welcome{
     font-family: "Montserrat", sans-serif;
     font-size: 16pt;
