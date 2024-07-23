@@ -1,0 +1,52 @@
+.precip-wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5em;
+    justify-content: center;
+}
+
+.graph-item1{
+    margin-top: 3em;
+    margin-bottom: 1em;
+    align-content: center;
+}
+.item-map img{
+    width: 500px;
+}
+.graph-item1 img{
+    width: 250px;
+}
+.graph-item2 img{
+    width: 250px;
+}
+
+.precip-descr h1{
+    padding-bottom: 0.5em;
+}
+.flood-wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+    justify-content: center;
+
+}
+.flood-item2, .flood-item4{
+    margin-top: 1em;
+}
+.flood-column1 h1{
+    margin-bottom: 0.5em;
+
+}
+
+.flood-column2 img{
+    height: 700px;
+    width: auto;
+}
+.flood-item2 img{
+    width: 250px;
+}
+
+.flood-item4 img{
+    width: 250px;
+}
+
