@@ -440,6 +440,11 @@
     background-size: 100% 2px;
   }
 
+.grayscale {
+    -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */
+    filter: grayscale(100%);
+}
+
 @keyframes slideInFromTop {
     0% {
         background-position: 60px 0px;
@@ -480,3 +485,4 @@ footer {
     font-size: 8pt;
     text-align: center;
 }
+

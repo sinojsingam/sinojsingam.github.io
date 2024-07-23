@@ -12,6 +12,7 @@
     display: flex;
     position: relative;
     justify-content: center;
+    overflow: hidden;
 }
 .contex-map{position: relative;}
 .context-title, .divider{position: absolute;}
@@ -94,13 +95,7 @@
 
 } */
 
-
-
-
-
-
-
-/* animation */
+/* context map animation */
 
 @keyframes country-dividerLeft {
     0% {
@@ -131,9 +126,6 @@
         padding-left: 20em;
     }
 }
-
-
-
 
 @property --num1 {
     syntax: "<integer>";
@@ -203,3 +195,63 @@
       --num3: 865;
     }
   }
+
+
+/* Buffer zone section */
+
+.buffer-zones-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+}
+
+.buffer-zone-item{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 0.5em;
+}
+.buffer-zones-text{
+    flex-grow: 1;
+    font-size: 11pt;
+    margin-right: 1em;
+    margin-left: 1em;
+}
+
+.buffer-zone-map{
+    flex-grow: 1;
+}
+
+.buffer-zone-map img{
+    width: 700px;
+    height: auto;
+    overflow: hidden;
+}
+
+.buffer-zone-graph img{
+    width: 500px;
+    height: auto;
+}
+.bivariate-wrapper{
+    margin-top: 2em;
+}
+.bivariate-map{
+    display: flex;
+}
+
+.bivariate-map img{
+    width: 500px;
+    height: auto;
+}
+.accessibility-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: space-between;
+}
+.accessibility-wrapper img{
+    width: 400px;
+    align-self: right;
+}
