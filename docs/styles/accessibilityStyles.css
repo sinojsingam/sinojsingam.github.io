@@ -1,6 +1,4 @@
-.acc-intro-wrapper{
-    background-color: lightblue;
-}
+
 .contex-map{
     width: 400px;
     height: 250px;
@@ -8,6 +6,7 @@
     background-size: contain;
     background-position: center;
 }
+
 .town-context-wrapper{
     display: flex;
     position: relative;

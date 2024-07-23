@@ -76,14 +76,10 @@
     height: 45px;
     
 }
-.mail-link{
-    transition:0.5s
-}
+
 .linkedin:hover img {filter: invert(39%) sepia(83%) saturate(5480%) hue-rotate(198deg) brightness(83%) contrast(92%);}
 .github:hover img {filter: invert(87%) sepia(37%) saturate(803%) hue-rotate(341deg) brightness(96%) contrast(90%);}
 .instagram:hover img {filter: invert(34%) sepia(45%) saturate(6389%) hue-rotate(322deg) brightness(92%) contrast(91%);}
-.mail-link:hover {color: #F06449;}
-
 
 .bg-text-wrapper{
     display: grid;
