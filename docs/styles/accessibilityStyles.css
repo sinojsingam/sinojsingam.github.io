@@ -1,33 +1,205 @@
 .acc-intro-wrapper{
     background-color: lightblue;
 }
-
+.contex-map{
+    width: 400px;
+    height: 250px;
+    background: url(../assets/accessibility_analysis/context.PNG) no-repeat;
+    background-size: contain;
+    background-position: center;
+}
 .town-context-wrapper{
     display: flex;
     position: relative;
     justify-content: center;
 }
-.context-title{
-    position: absolute;
-    text-align: right;
+.contex-map{position: relative;}
+.context-title, .divider{position: absolute;}
+.divider{height: 0.01em; background-color: black; padding: 0;}
+.country-divider{
+    top:36%;
 }
+.admin-divider{
+    top:60%;
+}
+.city-divider{
+    top:40%;
+    left: 25%;
+}
+
 .context-title h1{
-    border-bottom: 1px solid black;
+    font-weight: 600;
+    font-size: 8pt;
     padding-bottom: 0.5em;
 }
-.context-title p {padding-top: 0.5em;}
+.context-title p {padding-top: 0.5em; font-size: 8pt;}
+
+.country-name {top: 20%; left: 0%; margin-right: 0em;}
+.country-name h1{padding-right: 20em;}
 
 
-
-.country-name{text-align: right;}
-.country-name {top: 20.5%; left: 50.5%; padding-right: 20em;}
-.country-name h1{padding-left: 15em;}
-
-.city-name{text-align: right;}
-.city-name {top: 67.5%; left: 50.5%; padding-right: 20em;}
-.city-name h1{padding-left: 18em;}
-
-.admin-name{
-    position:absolute;
-    border: 2px solid black;
+.country-divider::after{
+    content: '';
+    display: block;
+    width: 0em;
+    background-color: black;
+    border: 0.01px solid black;
+    animation: country-dividerLeft 1s forwards;
 }
+
+
+.admin-name h1::before{
+    content: '';
+    display: block;
+    width: 0em;
+    background-color: black;
+    border: 0.01px solid black;
+    animation: admin-dividerLeft 1s forwards;
+}
+
+.city-name h1::before{
+    content: '';
+    display: block;
+    width: 0em;
+    background-color: black;
+    border: 0.01px solid black;
+    animation: city-dividerLeft 1s forwards;
+}
+
+.admin-name {text-align: left; top: 75%; left: 0%; padding-left: 0em;}
+.city-name {text-align: right; top: 78%; left: 52%; padding-right: 25em;}
+
+.descr{
+    display: none;
+    font-size: 10pt;
+    overflow: hidden;
+    position: absolute;
+    width: 25.5%;
+    top: 10%;
+    height: 80%;
+    left: 5%;
+}
+
+/* @media (max-width: 800px) {
+    .context-title h1 {border-bottom: none;}
+    .town-context-wrapper{flex-direction: column;}
+    .descr{position: unset;}
+    .country-name {top: 35%; left: 30%; padding-right: 0em; text-align: center;}
+    .country-name h1{padding-left: 0em;}
+    .admin-name {display: none;}
+
+
+    .city-name {top: 80.5%; left: 42.5%; padding-right: 0em; text-align: center;}
+    .city-name h1{padding-left: 0em;}
+
+} */
+
+
+
+
+
+
+
+/* animation */
+
+@keyframes country-dividerLeft {
+    0% {
+        width: 0em;
+        padding-right: 0em;
+    }
+    100% {
+        padding-right: 5em;
+    }
+}
+
+@keyframes admin-dividerLeft {
+    0% {
+        width: 0em;
+        padding-right: 0em;
+    }
+    100% {
+        padding-right: 19.5em;
+    }
+}
+
+@keyframes city-dividerLeft {
+    0% {
+        width: 0em;
+        padding-left: 0em;
+    }
+    100% {
+        padding-left: 20em;
+    }
+}
+
+
+
+
+@property --num1 {
+    syntax: "<integer>";
+    initial-value: 64889588;
+    inherits: false;
+  }
+  
+  .counter1 {
+    animation: counter1 1s ease-in;
+    counter-reset: num1 var(--num1);
+  }
+  .counter1::after {
+    content: counter(num1);
+  }
+  
+  @keyframes counter1 {
+    from {
+      --num1: 64000000;
+    }
+    to {
+      --num1: 64889588;
+    }
+  }
+
+  @property --num2 {
+    syntax: "<integer>";
+    initial-value: 183995;
+    inherits: false;
+  }
+  
+  .counter2 {
+    animation: counter2 1s ease-in;
+    counter-reset: num2 var(--num2);
+  }
+  .counter2::after {
+    content: counter(num2);
+  }
+  
+  @keyframes counter2 {
+    from {
+      --num2: 180000;
+    }
+    to {
+      --num2: 183995;
+    }
+  }
+
+  @property --num3 {
+    syntax: "<integer>";
+    initial-value: 865;
+    inherits: false;
+  }
+  
+  .counter3 {
+    animation: counter3 1s ease-in;
+    counter-reset: num3 var(--num3);
+  }
+  .counter3::after {
+    content: counter(num3);
+  }
+  
+  @keyframes counter3 {
+    from {
+      --num3: 700;
+    }
+    to {
+      --num3: 865;
+    }
+  }
