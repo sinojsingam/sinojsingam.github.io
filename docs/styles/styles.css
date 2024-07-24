@@ -20,6 +20,7 @@
     font-family: "Poiret One", sans-serif;
     font-size: 16pt;
     font-weight: 900;
+    padding: 1em 0em;
     /* padding: 1.5em; */
 }
 .text{
@@ -498,6 +499,9 @@ footer {
 }
 #lulc-intro{
     background-color: rgb(255, 252, 190);
+}
+#forest-intro{
+    background-color: rgb(161, 255, 150);
 }
 
 

@@ -15,6 +15,7 @@
 .training-pts-map{
     margin-left: 2em;
 }
+
 .tcc-wrapper{
     display: flex;
     align-items: center;
@@ -31,6 +32,7 @@
 
 /* SLIDE SHOW */
 .mySlides1, .mySlides2, .mySlides3 {display: none}
+
 img {vertical-align: middle;}
 
 /* Slideshow container */
@@ -48,12 +50,13 @@ img {vertical-align: middle;}
   width: auto;
   padding: 16px;
   margin-top: -22px;
-  color: white;
+  color: rgb(0, 0, 0);
   font-weight: bold;
   font-size: 18px;
-  transition: 0.6s ease;
+  transition: 0.3s ease;
   border-radius: 0 3px 3px 0;
   user-select: none;
+  background-color: rgba(240, 248, 255, 0.614);
 }
 
 /* Position the "next button" to the right */
@@ -64,6 +67,6 @@ img {vertical-align: middle;}
 
 /* On hover, add a grey background color */
 .prev:hover, .next:hover {
-  background-color: #f1f1f1;
+  background-color: #F06449;
   color: black;
 }

@@ -133,7 +133,7 @@
   }
   
   .counter1 {
-    animation: counter1 1s ease-in;
+    animation: counter1 2s ease-in;
     counter-reset: num1 var(--num1);
   }
   .counter1::after {
@@ -156,7 +156,7 @@
   }
   
   .counter2 {
-    animation: counter2 1s ease-in;
+    animation: counter2 2s ease-in;
     counter-reset: num2 var(--num2);
   }
   .counter2::after {
@@ -179,7 +179,7 @@
   }
   
   .counter3 {
-    animation: counter3 1s ease-in;
+    animation: counter3 2s ease-in;
     counter-reset: num3 var(--num3);
   }
   .counter3::after {
@@ -224,7 +224,7 @@
 }
 
 .buffer-zone-map img{
-    width: 700px;
+    width: 540px;
     height: auto;
     overflow: hidden;
 }

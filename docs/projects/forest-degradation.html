@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <title>Sinoj's ePortfolio</title>
     <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/forestStyles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
     <!-- navbar-->
@@ -46,12 +48,125 @@
         </div>
     </nav>
 
-    <div id="page-wrapper">
-        
+    <div class="">
+        <div  id="forest-intro" class="forest-intro-wrapper wrapper">
+            <div class="intro-wrapper">
+                <div>
+                    <h1 class="welcome-text-section">Forest Degradation</h1>
+                </div>
+                <div id="welcome-text">
+                    <p class="montserrat-font">Quantification of Forest Degradation</p>
+                </div>
+            </div>
+        </div>
+        <div class="map-wrapper">
+            <div class="map-container">
+                <div class="main-map">
+                    <img class="timeseries" src="../assets/forest/time_series.gif" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="method-wrapper wrapper">
+            <div class="workflow-wrapper">
+                <img src="../assets/forest/workflow.jpg" alt="Methodology overview">
+            </div>
+            <div class="method-desc">
+                <h1 class="title">Objective and methodology</h1>
+                <p class="text">Tropical deforestation, one of the main causes of carbon emissions and biodiversity loss, is
+                    leading to habitat fragmentation. Large mammals like the jaguar (Panthera onca) face
+                    shrinking habitats. In Bolivia, their primary habitat, tropical forests, is threatened by intensive
+                    agriculture, urbanization, and illegal hunting, endangering their near-threatened status.<br>
+                    Habitat fragmentation elevates species vulnerability, exacerbating the near-threatened
+                    status of South American jaguars. Therefore, we aimed to 1) measure the annual forest
+                    degradation between 2005 and 2011 in San Javier, Bolivia using satellite images. Then, 2)
+                    assess various landscape metrics to provide insight into the deteriorating habitat quality
+                    for jaguars and large mammals alike
+                
+                    <br><br>We used the following data sources to classify and estimate deforestation between 2005 -
+                    2011:<br></p>
+                    <br><ul class="data-sources">
+                        <li>Landsat 5 images between 2005 and 2011 were used to extract land use land cover
+                            information.</li>
+                        <li>Globcover 2010 dataset for understanding the existing land cover in 2010 as an alternative
+                            to field validation for acquiring training data.</li>
+                        <li>Deforestation rates from Global forest watch to validate classification results.</li>
+                    </ul>
+                    <br><p class="text">
+                    The workflow below shows the steps taken to achieve the classified images. The validation
+                    and evaluation of the classifier performance was done through the establishment of a
+                    regular grid of points. True label points were manually queried individually, and the start
+                    year of deforestation was noted. After extracting from each classified image the label for
+                    the coordinate of the same grid of points, true positive and false positive values showed
+                    insight into the performance of the forest and non-forested classification.
+                </p>
+            </div>
+        </div>
+        <div class="results-wrapper wrapper">
+            <div class="chart-wrapper">
+                <canvas id="degradation-chart" width="600"></canvas>
+            </div>
+            <div class="results-desc">
+                <p>The resulting graph distinguishes forested parcels from non-forested ones. The decrease in
+                    parcel area is accompanied by fragmentation into several small patches. Thus, the forested
+                    areas tend to decrease and fragment forested areas, while non-forested areas tend to
+                    increase in size and aggregate.
+                    This graph demonstrates the escalating pressures on the jaguar's primary habitat in Bolivia,
+                    predominantly due to deforestation caused by agricultural expansion. The metrics analyzed
+                    include Mean Contiguity, Patch Density, and the Shannon Diversity Index (SHDI), spanning
+                    from 2005 to 2011. The mean contiguity measures the contiguity between similar habitats. A
+                    stable trend is observed. Excluding 2010, the overall continuity has decreased. The patch
+                    density index reveals an increase in isolated forest fragments per unit area, notably
+                    intensifying after 2007 with a significant peak in 2008. The SHDI indicates an increase in
+                    biodiversity, reflecting a diversification of habitat types from 2005 to 2011.</p>
+            </div>
+        </div>
+        <div class="validation-wrapper wrapper">
+            <div class="validation-chart-wrapper">
+                <h1 class="title">Validation Grid Analysis for Classifier Performance Evaluation</h1>
+                <div class="validation-map"><img src="../assets/forest/gridpoints.png" alt=""></div>
+                <p class="text">Throughout the 87 points used for the grid, all
+                    points that were validated not to be degraded
+                    were correctly predicted to be forest. However,
+                    the more the area became deforested, the
+                    lower the accuracy of the classified maps.</p>
+            </div>
+            <div class="validation-map-wrapper">
+                <h1 class="title">Validation measurements</h1>
+                <p class="text">The classification results show a decreasing
+                    trend, where 2005 (100% accuracy) had the
+                    highest accuracy, and 2011 had the lowest
+                    (72% accuracy).</p>
+                <canvas id="validation-chart" width="200"></canvas>
+            </div>
+        </div>
+        <div class="degradation-discussion wrapper">
+            <p class="text">As the result section shows, the Jaguar's habitat is deteriorating. The average contiguity
+                index shows increasing discontinuity in the rainforest. Excluding 2010, overall continuity has
+                decreased, suggesting that large intact forest areas are becoming increasingly segmented.
+                Furthermore, an increase in patch density indicates greater habitat fragmentation. Finally,
+                the SHDI indicates that what was once a vast primary forest has become a complex
+                landscape interspersed with agricultural areas.
+                However, these results are open to debate. The year 2010 presented atypical results due to
+                classification issues encountered with satellite image analysis. Difficulties distinguishing
+                between bare soil and agricultural land led to their amalgamation into a single category,
+                enhancing overall classification accuracy. This consolidation was substantiated by validation
+                processes, which confirmed increased precision when these two categories were
+                combined. However, this did not resolve all issues for 2010, where some non-forest areas
+                were mistakenly classified as forest. Additionally, despite efforts to mitigate the impact of
+                clouds on image quality, some satellite images remained unusable, further limiting the
+                accuracy of observations. The study concluded in 2011, coinciding with the
+                decommissioning of the Landsat 5 satellite, which produced blurred and incomplete
+                images by then.<br><br>Analysis of the various satellite images and the various metrics used to analyze them over
+                the period 2005-2011 clearly indicates a progressive deterioration in the quality of the habitat
+                of the jaguar and other large mammals. In San Javier, Bolivia, primary rainforests are being
+                cleared for agriculture, severely restricting the habitat of the endangered jaguar and
+                pushing it closer to extinction</p>
+        </div>
     </div>
 
-        <!-- Scripts -->
-    <script src="../scripts/main.js"></script>
+     <!-- Scripts -->
+    <script src="../scripts/forest.js"></script>
+
     <footer>
         <p>2024. Proudly built and designed by me.</p>
     </footer>
