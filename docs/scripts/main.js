@@ -24,15 +24,15 @@ for (i = 0; i < coll.length; i++) {
 }
 
 
-// LOADING
+// LOADING SCRIPT
 var img = document.getElementById('acx')
-
+document.body.appendChild(div)
 function loaded() {
   console.log('buffer map loaded')
 }
 
-if (img.complete) {
-  loaded()
+if (img.complete===false) {
+  loaded(console.log('buffer map not loaded'))
 } else {
   img.addEventListener('load', loaded)
   img.addEventListener('error', function() {
