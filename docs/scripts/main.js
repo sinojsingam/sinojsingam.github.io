@@ -23,31 +23,71 @@ for (i = 0; i < coll.length; i++) {
   });
 }
 
+var delayInMilliseconds = 2 * 1000; //5 seconds
 
 // LOADING SCRIPT
-var imgDiv = document.getElementById('acx')
-var img = document.getElementById("acx_image");
-const div = document.createElement("div");
-const loading_cont = document.createElement("div");
-const loader = document.createElement("div");
+// var imgDiv = document.getElementById('acx');
+// var img = imgDiv.querySelector("img");
+
+// const div = document.createElement("div");
+// const loading_cont = document.createElement("div");
+// const loader = document.createElement("div");
 
 
-div.className = "loading-screen";
-loading_cont.className = "loading-container";
-loader.className = "loader";
-imgDiv.append(div);
-div.append(loading_cont);
-loading_cont.append(loader);
-function loaded() {
-  console.log('buffer map loaded')
-  div.style.display = 'none'
+// div.className = "loading-screen";
+// loading_cont.className = "loading-container";
+// loader.className = "loader";
+// imgDiv.append(div);
+// div.append(loading_cont);
+// loading_cont.append(loader);
+// function loaded() {
+//   console.log('buffer map loaded')
+//   div.style.opacity = 0;
+// }
+
+
+// setTimeout(function() {
+//   if (img.complete) {
+//     loaded()
+//   } else {
+//     img.addEventListener('load', loaded)
+//     img.addEventListener('error', function() {
+//         alert('error')
+//     })
+//   }
+// }, delayInMilliseconds);
+
+// Select all elements with the class 'acx'
+var imgDivs = document.querySelectorAll('.imgDiv');
+
+// Function to handle the loading screen and image load event
+function handleImageLoading(imgDiv) {
+  var img = imgDiv.querySelector("img");
+
+  const div = document.createElement("div");
+  const loading_cont = document.createElement("div");
+  const loader = document.createElement("div");
+
+  div.className = "loading-screen";
+  loading_cont.className = "loading-container";
+  loader.className = "loader";
+  imgDiv.append(div);
+  div.append(loading_cont);
+  loading_cont.append(loader);
+
+  function loaded() {
+    console.log('buffer map loaded');
+    div.style.opacity = 0;
+  }
+  if (img.complete) {
+    loaded();
+  } else {
+    img.addEventListener('load', loaded);
+    img.addEventListener('error', function() {
+      alert('error');
+    });
+  }
 }
 
-if (img.complete) {
-  loaded()
-} else {
-  img.addEventListener('load', loaded)
-  img.addEventListener('error', function() {
-      alert('error')
-  })
-}
+// Loop through each imgDiv and apply the loading logic
+imgDivs.forEach(handleImageLoading);

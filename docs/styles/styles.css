@@ -477,6 +477,72 @@ mark{
 }
 
 /* ====================================================================
+ * # ANIMATIONS
+ * # Loading screen
+ * -------------------------------------------------------------------- */
+
+.imgDiv{
+    position: relative;
+}
+ .loading-screen{
+    opacity: 1;
+    transition: 0.2s;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(229, 229, 229);
+  }
+  .loading-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  
+  .loader {
+    width: 64px;
+    height: 64px;
+    position: relative;
+    background: #FFF;
+    border-radius: 50%;
+    transform: rotate(45deg);
+    animation: rotate 2s linear infinite;
+  }
+  .loader:before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 15px;
+    height: 30px;
+    background: #FF3D00;
+    transform: skew(5deg , 60deg) translate(-50%, -5%);
+  }
+  
+  .loader:after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #FFF;
+    transform:translate(-50% , -50%);
+  }
+  
+  @keyframes rotate {
+    0% { transform: rotate(45deg)}
+    30% , 50% , 70%  { transform: rotate(230deg)}
+    40% , 60% , 80% { transform: rotate(240deg)}
+    100% {  transform: rotate(245deg)}
+  }
+  
+  
+
+
+/* ====================================================================
  * # FOOTER
  * -------------------------------------------------------------------- */
 footer {
@@ -561,3 +627,4 @@ img {vertical-align: middle;}
   background-color: #F06449;
   color: black;
 }
+
