@@ -25,10 +25,10 @@ for (i = 0; i < coll.length; i++) {
 
 
 // LOADING
-var img = document.querySelector('img')
+var img = document.getElementById('acx')
 
 function loaded() {
-  alert('loaded')
+  console.log('buffer map loaded')
 }
 
 if (img.complete) {
