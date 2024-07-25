@@ -25,14 +25,26 @@ for (i = 0; i < coll.length; i++) {
 
 
 // LOADING SCRIPT
-var img = document.getElementById('acx')
-document.body.appendChild(div)
+var imgDiv = document.getElementById('acx')
+var img = document.getElementById("acx_image");
+const div = document.createElement("div");
+const loading_cont = document.createElement("div");
+const loader = document.createElement("div");
+
+
+div.className = "loading-screen";
+loading_cont.className = "loading-container";
+loader.className = "loader";
+imgDiv.append(div);
+div.append(loading_cont);
+loading_cont.append(loader);
 function loaded() {
   console.log('buffer map loaded')
+  div.style.display = 'none'
 }
 
-if (img.complete===false) {
-  loaded(console.log('buffer map not loaded'))
+if (img.complete) {
+  loaded()
 } else {
   img.addEventListener('load', loaded)
   img.addEventListener('error', function() {
