@@ -63,21 +63,23 @@ var imgDivs = document.querySelectorAll('.imgDiv');
 // Function to handle the loading screen and image load event
 function handleImageLoading(imgDiv) {
   var img = imgDiv.querySelector("img");
-
-  const div = document.createElement("div");
+  img.style.opacity = 0;
+  const loading_screen = document.createElement("div");
   const loading_cont = document.createElement("div");
   const loader = document.createElement("div");
 
-  div.className = "loading-screen";
+  loading_screen.className = "loading-screen";
   loading_cont.className = "loading-container";
   loader.className = "loader";
-  imgDiv.append(div);
-  div.append(loading_cont);
+  imgDiv.append(loading_screen);
+  loading_screen.append(loading_cont);
   loading_cont.append(loader);
 
   function loaded() {
     console.log('buffer map loaded');
-    div.style.opacity = 0;
+    loading_screen.style.opacity = 0;
+    img.style.opacity = 1;
+    loader.style.display = "none";
   }
   if (img.complete) {
     loaded();
@@ -87,6 +89,10 @@ function handleImageLoading(imgDiv) {
       alert('error');
     });
   }
+  // Set a timeout to test when loading screen appears
+  // setTimeout(function() {
+
+  // }, delayInMilliseconds);
 }
 
 // Loop through each imgDiv and apply the loading logic
