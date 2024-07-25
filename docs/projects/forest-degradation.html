@@ -55,7 +55,7 @@
                     <h1 class="welcome-text-section">Forest Degradation</h1>
                 </div>
                 <div id="welcome-text">
-                    <p class="montserrat-font">Quantification of Forest Degradation</p>
+                    <p class="montserrat-font">Deforestation induced habitat fragmentation in San Javier, Bolivia</p>
                 </div>
             </div>
         </div>
@@ -68,7 +68,7 @@
         </div>
         <div class="method-wrapper wrapper">
             <div class="workflow-wrapper">
-                <img src="../assets/forest/workflow.jpg" alt="Methodology overview">
+                <img src="../assets/forest/workflow.png" alt="Methodology overview">
             </div>
             <div class="method-desc">
                 <h1 class="title">Objective and methodology</h1>
@@ -82,14 +82,13 @@
                     assess various landscape metrics to provide insight into the deteriorating habitat quality
                     for jaguars and large mammals alike
                 
-                    <br><br>We used the following data sources to classify and estimate deforestation between 2005 -
+                    <br><br>We used Google Earth Engine to access and analyze the following data sources for deforestation activities between 2005 and
                     2011:<br></p>
                     <br><ul class="data-sources">
                         <li>Landsat 5 images between 2005 and 2011 were used to extract land use land cover
                             information.</li>
                         <li>Globcover 2010 dataset for understanding the existing land cover in 2010 as an alternative
                             to field validation for acquiring training data.</li>
-                        <li>Deforestation rates from Global forest watch to validate classification results.</li>
                     </ul>
                     <br><p class="text">
                     The workflow below shows the steps taken to achieve the classified images. The validation
@@ -102,22 +101,25 @@
             </div>
         </div>
         <div class="results-wrapper wrapper">
-            <div class="chart-wrapper">
-                <canvas id="degradation-chart" width="600"></canvas>
-            </div>
-            <div class="results-desc">
-                <p>The resulting graph distinguishes forested parcels from non-forested ones. The decrease in
-                    parcel area is accompanied by fragmentation into several small patches. Thus, the forested
-                    areas tend to decrease and fragment forested areas, while non-forested areas tend to
-                    increase in size and aggregate.
-                    This graph demonstrates the escalating pressures on the jaguar's primary habitat in Bolivia,
-                    predominantly due to deforestation caused by agricultural expansion. The metrics analyzed
-                    include Mean Contiguity, Patch Density, and the Shannon Diversity Index (SHDI), spanning
-                    from 2005 to 2011. The mean contiguity measures the contiguity between similar habitats. A
-                    stable trend is observed. Excluding 2010, the overall continuity has decreased. The patch
-                    density index reveals an increase in isolated forest fragments per unit area, notably
-                    intensifying after 2007 with a significant peak in 2008. The SHDI indicates an increase in
-                    biodiversity, reflecting a diversification of habitat types from 2005 to 2011.</p>
+            <h1 class="title">Results</h1>
+            <div class="results-graph-wrapper">
+                <div class="chart-wrapper">
+                    <canvas id="degradation-chart" width="600"></canvas>
+                </div>
+                <div class="results-desc">
+                    <p>The resulting graph distinguishes forested parcels from non-forested ones. The decrease in
+                        parcel area is accompanied by fragmentation into several small patches. Thus, the forested
+                        areas tend to decrease and fragment forested areas, while non-forested areas tend to
+                        increase in size and aggregate.
+                        This graph demonstrates the escalating pressures on the jaguar's primary habitat in Bolivia,
+                        predominantly due to deforestation caused by agricultural expansion. The metrics analyzed
+                        include Mean Contiguity, Patch Density, and the Shannon Diversity Index (SHDI), spanning
+                        from 2005 to 2011. The mean contiguity measures the contiguity between similar habitats. A
+                        stable trend is observed. Excluding 2010, the overall continuity has decreased. The patch
+                        density index reveals an increase in isolated forest fragments per unit area, notably
+                        intensifying after 2007 with a significant peak in 2008. The SHDI indicates an increase in
+                        biodiversity, reflecting a diversification of habitat types from 2005 to 2011.</p>
+                </div>
             </div>
         </div>
         <div class="validation-wrapper wrapper">
@@ -133,13 +135,14 @@
             <div class="validation-map-wrapper">
                 <h1 class="title">Validation measurements</h1>
                 <p class="text">The classification results show a decreasing
-                    trend, where 2005 (100% accuracy) had the
+                    trend, where 2005 (99% accuracy) had the
                     highest accuracy, and 2011 had the lowest
                     (72% accuracy).</p>
                 <canvas id="validation-chart" width="200"></canvas>
             </div>
         </div>
         <div class="degradation-discussion wrapper">
+            <h1 class="title">Discussion and conclusion</h1>
             <p class="text">As the result section shows, the Jaguar's habitat is deteriorating. The average contiguity
                 index shows increasing discontinuity in the rainforest. Excluding 2010, overall continuity has
                 decreased, suggesting that large intact forest areas are becoming increasingly segmented.
