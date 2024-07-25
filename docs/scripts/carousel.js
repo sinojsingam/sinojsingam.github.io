@@ -1,10 +1,25 @@
 //slide show effect
 
-let slideIndex = [1,1,1]; //initial slide
-let slideId = ["mySlides1", "mySlides2", "mySlides3"];
-showSlides(1, 0);
-showSlides(1, 1);
-showSlides(1, 2);
+let slideIndex = [1,1,1,1]; //initial slide
+let slideId = ["mySlides1", "mySlides2", "mySlides3", "mySlides4"];
+
+
+
+try {
+    showSlides(1, 0);
+    showSlides(1, 1);
+    showSlides(1, 2);
+  } catch (error) {
+    console.error(error);
+  }
+
+
+try {
+    showSlides(1, 3);
+  } catch (error) {
+    console.error(error);
+  }
+
 
 function plusSlides(n, no) {
   showSlides(slideIndex[no] += n, no);
