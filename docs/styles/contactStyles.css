@@ -10,6 +10,7 @@
 }
 
 .hobbies-section{
+    padding-bottom: 2em;
     background-color: #606060;
     color: aliceblue;
 }
@@ -98,23 +99,13 @@
     height: 26em;
     max-height:max-content; 
     max-width:max-content;
+    overflow: hidden;
 }
 
-
-#bg-image{
+.imgDiv img{
     margin-left: 1.5em;
     margin-right: 0.5em;
-    background: url(../assets/headshots/presentation.jpeg) no-repeat;
-    background-size: cover;
-    
-}
-
-#skii-image{
-    margin-left: 0.5em;
-    margin-right: 0.5em;
-    background: url(../assets/headshots/skiing.jpeg) no-repeat ;
-    background-size: cover;
-    background-position: 0px -86px;
+    width: 100%;
 }
 
 #welcome{

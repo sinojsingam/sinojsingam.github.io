@@ -91,7 +91,14 @@ function handleImageLoading(imgDiv) {
   }
   // Set a timeout to test when loading screen appears
   // setTimeout(function() {
-
+  //   if (img.complete) {
+  //     loaded();
+  //   } else {
+  //     img.addEventListener('load', loaded);
+  //     img.addEventListener('error', function() {
+  //       alert('error');
+  //     });
+  //   }
   // }, delayInMilliseconds);
 }
 
