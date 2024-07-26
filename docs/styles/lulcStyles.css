@@ -29,4 +29,18 @@
     background-color: bisque;
 }
 
+.tcc-item img{
+    vertical-align: middle;
+    margin: 0em 1em;
+}
 
+.tcc-item{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.tcc-item p{
+    margin: 1em 0;
+}
