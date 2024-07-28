@@ -48,6 +48,13 @@
 /* ====================================================================
  * # CSS RESET
  * -------------------------------------------------------------------- */
+
+* { 
+    -moz-box-sizing: border-box; 
+    -webkit-box-sizing: border-box; 
+     box-sizing: border-box; 
+}
+
  html, body, div, span, applet, object,
  iframe, h1, h2, h3, h4, h5, h6, p, blockquote,
  pre, a, abbr, acronym, address, big, cite,
@@ -75,9 +82,43 @@
  * -------------------------------------------------------------------- */
 
 .wrapper{
-    padding: 0.5em 2.5em 0.5em 2.5em;
+    padding: 1em 20em;
     font-family: "Montserrat", sans-serif;
     font-weight: 300;
+}
+.side-by-side{
+    display: flex;
+}
+
+.side-text{
+    flex-grow: 0;
+    margin: 1em 1em;
+}
+.side-right{
+    flex-direction: row-reverse;
+}
+.side-image{
+    flex-grow: 4;
+    min-width: 60%;
+    margin: 0.5em 0.5em;
+}
+.side-image img{
+    width: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media screen and (max-width: 800px){
+    .side-by-side{
+        display: grid;
+        margin: 2em 0em;
+    }
+    .wrapper{
+        padding: 0.5em 2em;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 300;
+    }
 }
 
 /* ====================================================================
@@ -85,32 +126,23 @@
  * -------------------------------------------------------------------- */
 
 #s-intro{
-    height : 14em;
+    height : 18em;
     background-color: var(--color-3);
     background: url("../assets/cover_images/contour_lines.png");
     background-size: cover;
     background-position: 60px 130px;
     animation: slideInFromTop 40s linear 0s infinite normal;
-    /* animation-timing-function: linear;
-    -webkit-animation-timing-function: linear; */
+    align-content: center;
+    position: relative;
 }
 
 .intro-wrapper{
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    text-align: center;
 }
 
-#welcome-text{
-    font-family: "Poirot One", sans-serif;
-    padding: 0.5em 2em 0em 2em;
-}
-
-.welcome-text-section{
-    font-family: "Poirot One", sans-serif;
-    padding: 0.5em 2em 0em 2em;
-}
 /* ====================================================================
  * # PROFILE SECTION
  * -------------------------------------------------------------------- */
@@ -118,8 +150,8 @@
 #s-profile{
     height: auto;
     background-color: var(--color-1);
-    padding: 1.5em;
     padding-bottom: 3.5em;
+    position: relative;
 }
 
 .s-container{
@@ -138,6 +170,7 @@
 #s-skills{
     background-color: var(--color-2);
     height: auto;
+    position: relative;
 }
 
 .skill-container{
@@ -243,25 +276,17 @@
 /* ====================================================================
  * # SECTION TITLE & DIVIDER
  * -------------------------------------------------------------------- */
+
  .section-title{
-    font-family:  "Poiret One", sans-serif;
     position: absolute;
-    left: 43.5%;
-    text-align: center;
-    display: block;
-    font-weight: 800;
+    top: -35.8px;
+    left: 46%;
     background-color: inherit;
-    padding: 0.5em 1.5em 1.5em 1.5em;
-    width: 4.5em;
+    padding: 0.5em 0em;
+    padding-left: 2em;
+    padding-right: 2em;
 }
 
-#profile-title {
-    top: 16em;
-}
-
-#skill-title {
-    top: 29em;
-}
 .skill-images{
     height: 50px;
     width: 50px;
@@ -274,11 +299,9 @@
     margin: 0em 2em 0em 2em;
 }
 
-@media (max-width: 800px) {
-    #skill-title, #profile-title {
-        display: none;
-    }
-}
+/* @media (max-width: 800px) {
+   
+} */
 /* ====================================================================
  * # NAV BAR
  * -------------------------------------------------------------------- */

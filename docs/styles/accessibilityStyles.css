@@ -196,63 +196,6 @@
   }
 
 
-/* Buffer zone section */
-
 .buffer-zones-wrapper{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     background-color: antiquewhite;
-}
-
-
-
-.buffer-zone-item{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    margin-bottom: 0.5em;
-}
-.buffer-zones-text{
-    flex-grow: 1;
-    font-size: 11pt;
-    margin-right: 1em;
-    margin-left: 1em;
-}
-
-.buffer-zone-map{
-    flex-grow: 1;
-}
-
-.buffer-zone-map img{
-    width: 640px;
-    height: auto;
-    overflow: hidden;
-}
-
-.buffer-zone-graph img{
-    width: 500px;
-    height: auto;
-}
-.bivariate-wrapper{
-    margin-top: 2em;
-}
-.bivariate-map{
-    display: flex;
-}
-
-.bivariate-map img{
-    width: 500px;
-    height: auto;
-}
-.accessibility-wrapper{
-    display: flex;
-    flex-direction: column;
-    align-items: end;
-    justify-content: space-between;
-}
-.accessibility-wrapper img{
-    width: 400px;
-    align-self: right;
 }

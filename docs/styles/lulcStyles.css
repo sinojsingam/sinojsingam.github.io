@@ -1,27 +1,8 @@
-.training-pts-map img {
-    width: 400px;
-}
-.tcc_maps{
-    width: 300px;
-    padding: 0 1em;
-}
-.lulc-context{
-    margin-top: 2em;
-}
-.lulc-descr{
-    display: flex;
-    margin-bottom: 2em;
-}
-.training-pts-map{
-    margin-left: 2em;
-}
-
-.tcc-wrapper{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    align-content: center;
-}
+.side-image {
+    flex-grow: 4;
+    min-width: 30%;
+    margin: 0.5em 0.5em;
+  }
 
 .algo-title-wrapper{
     padding: 1em 1.5em;

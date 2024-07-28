@@ -196,3 +196,11 @@
     z-index: 2;
 }
 
+.slideshow-container {
+    height: 560px;
+}
+
+.slideshow-container img {
+    width: 10%;
+    height: auto;
+}

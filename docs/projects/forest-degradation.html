@@ -60,17 +60,17 @@
             </div>
         </div>
         <div class="map-wrapper">
-            <div class="map-container">
-                <div class="main-map imgDiv">
-                    <img class="timeseries" src="../assets/forest/time_series.gif" alt="">
-                </div>
+            <div class="side-by-side">
+                <div class="side-text" style="width: 10vw;"></div>
+                <div class="side-image imgDiv"><img class="timeseries" src="../assets/forest/time_series.gif" alt=""></div>
+                <div class="side-text" style="width: 10vw;"></div>
             </div>
         </div>
-        <div class="method-wrapper wrapper">
-            <div class="workflow-wrapper imgDiv">
+        <div class="side-by-side wrapper">
+            <div class="side-image imgDiv">
                 <img src="../assets/forest/workflow.png" alt="Methodology overview">
             </div>
-            <div class="method-desc">
+            <div class="side-text">
                 <h1 class="title">Objective and methodology</h1>
                 <p class="text">Tropical deforestation, one of the main causes of carbon emissions and biodiversity loss, is
                     leading to habitat fragmentation. Large mammals like the jaguar (Panthera onca) face
@@ -100,13 +100,13 @@
                 </p>
             </div>
         </div>
-        <div class="results-wrapper wrapper">
+        <div class="results-wrapper wrapper" style="background-color: antiquewhite;">
             <h1 class="title">Results</h1>
-            <div class="results-graph-wrapper">
-                <div class="chart-wrapper">
+            <div class="side-by-side">
+                <div class="side-image">
                     <canvas id="degradation-chart" width="600"></canvas>
                 </div>
-                <div class="results-desc">
+                <div class="side-text">
                     <p>The resulting graph distinguishes forested parcels from non-forested ones. The decrease in
                         parcel area is accompanied by fragmentation into several small patches. Thus, the forested
                         areas tend to decrease and fragment forested areas, while non-forested areas tend to
@@ -122,10 +122,10 @@
                 </div>
             </div>
         </div>
-        <div class="validation-wrapper wrapper">
-            <div class="validation-chart-wrapper">
+        <div class="side-by-side wrapper" style="background-color: antiquewhite;">
+            <div class="">
                 <h1 class="title">Validation Grid Analysis for Classifier Performance Evaluation</h1>
-                <div class="validation-map imgDiv">
+                <div class="side-image imgDiv">
                     <img src="../assets/forest/gridpoints.png" alt="">
                 </div>
                 <p class="text">Throughout the 87 points used for the grid, all
@@ -134,7 +134,7 @@
                     the more the area became deforested, the
                     lower the accuracy of the classified maps.</p>
             </div>
-            <div class="validation-map-wrapper">
+            <div class="side-image">
                 <h1 class="title">Validation measurements</h1>
                 <p class="text">The classification results show a decreasing
                     trend, where 2005 (99% accuracy) had the
