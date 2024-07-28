@@ -109,7 +109,7 @@
     margin-right: auto;
 }
 
-@media screen and (max-width: 800px){
+@media screen and (max-width: 900px){
     .side-by-side{
         display: grid;
         margin: 2em 0em;
