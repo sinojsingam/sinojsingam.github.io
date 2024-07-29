@@ -115,23 +115,8 @@
     max-width: 70vw;
 }
 
-@media screen and (max-width: 1000px){
-    .side-by-side{
-        display: grid;
-        margin: 2em 0em;
-    }
-    .wrapper{
-        padding: 0.5em 2em;
-        font-family: "Montserrat", sans-serif;
-        font-weight: 300;
-    }
-    .skill-grid{
-        grid-template-columns: 1fr 1fr 1fr 1fr;
-    }
-    #time-series{
-        max-width: 90vw;
-    }
-}
+
+
 
 /* ====================================================================
  * # INTRODUCTION
@@ -583,9 +568,37 @@ footer {
     font-family: 'Courier New', Courier, monospace;
     background-color: var(--color-6);
     padding: 3em 0em 5em 0em;
-    font-size: 8pt;
+    font-size: 10pt;
     text-align: center;
 }
+.footer-links{
+    padding: 0.5em 1em;
+}
+.footer-links a{
+    color: var(--color-text);
+}
+.footer-logos{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    padding: 2em 0em;
+    text-align: left;
+}
+#eu-logo{
+    height: 100px;
+}
+#gem-desc{
+    padding-left: 0.5em; 
+    justify-self: center; 
+    align-self: center;
+}
+#uclouvain{
+    width: 300px;
+}
+#tartu, #itc{
+    width: 100px;
+}
+.eu-container{display: flex; width: 30%;}
 
 /* ====================================================================
  * # Projects header colors
@@ -632,7 +645,7 @@ footer {
      transition:0.5s
 }
 
-.ext-link:hover {color: #F06449;}
+.ext-link:hover {color: #F06449; cursor: pointer;}
 
 
 
@@ -679,3 +692,33 @@ img {vertical-align: middle;}
   color: black;
 }
 
+/* ====================================================================
+ * # MOBILE STYLES
+ * -------------------------------------------------------------------- */
+
+
+@media screen and (max-width: 1000px){
+    .side-by-side{
+        display: grid;
+        margin: 2em 0em;
+    }
+    .wrapper{
+        padding: 0.5em 2em;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 300;
+    }
+    .skill-grid{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+    #time-series{
+        max-width: 90vw;
+    }
+    .footer-logos{
+        display: block;
+        /* flex-direction: column;
+        align-items: center; */
+    }
+    .eu-container{
+        width: 100%;
+    }
+}
