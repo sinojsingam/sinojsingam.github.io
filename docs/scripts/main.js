@@ -89,7 +89,7 @@ function handleImageLoading(imgDiv) {
       alert('error');
     });
   }
-  // Set a timeout to test when loading screen appears
+  // !!!!!Set a timeout to test when loading screen appears
   // setTimeout(function() {
   //   if (img.complete) {
   //     loaded();

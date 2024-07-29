@@ -29,6 +29,9 @@
     text-align: justify;
     align-content: center;
 }
+.color-aliceblue {
+    color: aliceblue;
+}
 :root{
     /* COLORS */
     --color-1: #F06449;
@@ -108,8 +111,11 @@
     margin-left: auto;
     margin-right: auto;
 }
+#time-series{
+    max-width: 70vw;
+}
 
-@media screen and (max-width: 900px){
+@media screen and (max-width: 1000px){
     .side-by-side{
         display: grid;
         margin: 2em 0em;
@@ -118,6 +124,12 @@
         padding: 0.5em 2em;
         font-family: "Montserrat", sans-serif;
         font-weight: 300;
+    }
+    .skill-grid{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+    #time-series{
+        max-width: 90vw;
     }
 }
 
@@ -279,7 +291,7 @@
 
  .section-title{
     position: absolute;
-    top: -35.8px;
+    top: -36.16px;
     left: 46%;
     background-color: inherit;
     padding: 0.5em 0em;
@@ -299,9 +311,6 @@
     margin: 0em 2em 0em 2em;
 }
 
-/* @media (max-width: 800px) {
-   
-} */
 /* ====================================================================
  * # NAV BAR
  * -------------------------------------------------------------------- */
@@ -516,7 +525,7 @@ mark{
     height: 100%;
     background-color: rgb(229, 229, 229);
     border-radius: 0.6em;
-    transform: scale(90%);
+    transform: scale(70%);
   }
   .loading-container{
     display: flex;
