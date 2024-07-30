@@ -23,7 +23,7 @@
                 <div class="nav-child">
                     <div class="dropdown">
                         <div class="projects-wrapper nav-link-wrapper">
-                            <a class="projects-button-item nav-link un" id="project-link">Projects</a>
+                            <a class="projects-button-item nav-link un nav-link-active" id="project-link">Projects</a>
                             <div class="nav-downarrow projects-button-item"><img src="../assets/icons/downarrow.svg" alt="down arrow"></div>
                         </div>
                         <div class="">
@@ -63,8 +63,20 @@
             <div class="side-by-side">
                 <div class="precip-descr">
                     <h1 class="title">Precipitation predictions</h1>
-                    <p>Using Tartu University's High Performance computer clusters and python programming language, I was able to automate and analyse Copernicus Climate netCDF data to provide some insight into the precipitation projections for Estonia.
-                        <br>Take a closer look at one of the scenarios and the methodology behind the predictions <a class="ext-link" target="_blank" href="https://sinojsingam.github.io/precipitation_projections/">webmap</a>.</p>
+                    <p class="side-text">One of the consequences of global warming is the global sea level rise and changes
+                        in precipitation patterns, both of which may make certain places vulnerable to flooding.
+                        We explored the future scenarios for these factors in Estonia with
+                        datasets available in the Copernicus Climate Data Store using Python
+                        and Quantum GIS (QGIS) for two different representative concentration pathways
+                        (RCP 4.5 and RCP 8.5). Sea level change data reveals that the mean sea level
+                        change in Estonia is mild opposite to the European average that is getting higher. One
+                        possible explanation for that is the post-glacial land uplift in Estonia. Analysis of
+                        precipitation data shows that mitigation can be achieved if climate policies are
+                        stringent and carbon neutrality is met, however, if that was not the case, then the
+                        extremes in the frequency of precipitation and the intensity would increase for the
+                        whole of Estonia with the midwestern municipalities, such as Pärnu, suffering the most.
+                        <br><a class="ext-link" target="_blank" href="https://sinojsingam.github.io/precipitation_projections/">Take a closer look</a> 
+                        at one of the scenarios and the methodology behind the predictions.</p>
                 </div>
                 <div class="side-image imgDiv">
                     <img src="../assets/flood/precip-pred.gif" alt="">
@@ -90,15 +102,22 @@
             <div class="flood-column1">
                 <div class="side-text">
                     <h1 class="title" style="color: white;">Flood modelling</h1>
-                    <p style="color: white;">"At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, </p>
+                    <p style="color: white;">
+                        As predicted, the flooding scenarios in Pärnu are expected to worsen in the future as the city
+                        has already suffered from flooding in the past. The storm surge in the Baltic city reached 275 cm above mean sea level, 
+                        becoming the largest coastal flood in Estonia. I used BIM and topographic data to visualize the flood that had occured and used
+                        the predictions to simulate the disastrous scenario of RCP 8.5 (Figure 1). This technique enables decision makers to pinpoint at-risk houses
+                        and develop mitigation plans to curb the effects of flooding. As Figure 2 shows, the extent of the potential flood in 2100 is catastrophic
+                        affecting a large portion of the city. The GIS-based analysis of the flood scenarios is crucial for the city's resilience and sustainability. 
+                    </p>
                 </div>
                 <div class="side-image imgDiv">
                     <img src="../assets/flood/flood1.PNG" alt="">
-                    <p style="color: white;" class="image-caption">Flooding of Pärnu in January of 2005.</p>
+                    <p style="color: white;" class="image-caption">Figure 1. Flooding of Pärnu in January of 2005.</p>
                 </div>
                 <div class="side-image imgDiv">
                     <img src="../assets/flood/flood2100.PNG" alt="">
-                    <p style="color: white;" class="image-caption" >Projected flood scenario in 2100.</p>
+                    <p style="color: white;" class="image-caption">Figure 2. Projected flood scenario in 2100.</p>
                 </div>
             </div>
             <div class="side-image imgDiv">
@@ -113,9 +132,9 @@
     <script src="../scripts/main.js"></script>
     <footer>
         <div class="footer-links">
-            <a class="ext-link" href="./boiletplate.html">Home</a>
+            <a class="ext-link" href="../../index.html">Home</a>
             <span>|</span>
-            <a class="ext-link" href="./contact.html">Contact</a>
+            <a class="ext-link" href="../../contact.html">Contact</a>
         </div>
         <p>&copy; Copyright 2024. Proudly built and designed by me.</p>
         <div class="footer-logos">

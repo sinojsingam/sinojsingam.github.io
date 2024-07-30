@@ -55,7 +55,8 @@
 * { 
     -moz-box-sizing: border-box; 
     -webkit-box-sizing: border-box; 
-     box-sizing: border-box; 
+     box-sizing: border-box;
+     scroll-behavior: smooth;
 }
 
  html, body, div, span, applet, object,
@@ -77,6 +78,7 @@
      vertical-align: baseline;
      font: 1em "Montserrat" sans-serif;
      color: var(--color-text);
+
      
 }
 
@@ -96,6 +98,7 @@
 .side-text{
     flex-grow: 0;
     margin: 1em 1em;
+    text-align: justify;
 }
 .side-right{
     flex-direction: row-reverse;
@@ -174,8 +177,6 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    /* align-content: center; */
-    /* justify-content: center; */
     padding: 1.5em 1.5em 1.5em 1.5em;
 }
 .skills{
@@ -184,7 +185,6 @@
 }
 .skill-grid {
     display: inline-grid;
-    /* grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); */
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
     width: 100%;
     padding: 10px;
@@ -276,7 +276,7 @@
 
  .section-title{
     position: absolute;
-    top: -36.16px;
+    top: -33.4px;
     left: 46%;
     background-color: inherit;
     padding: 0.5em 0em;
@@ -622,6 +622,9 @@ footer {
 #ihaste-intro{
     background-color: #d4c2ff;
 }
+#pcc-intro{
+    background-color: #c6ff9e;
+}
 
 /* ====================================================================
  * # IMAGE CAPTION SECTION
@@ -647,6 +650,31 @@ footer {
 
 .ext-link:hover {color: #F06449; cursor: pointer;}
 
+
+/* ====================================================================
+ * # TABLE STYLES
+ * -------------------------------------------------------------------- */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1.5em 0em;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    font-size: 10pt;
+  }
+  
+  th, td {
+    text-align: left;
+    padding: 8px;
+  }
+  
+  tr:nth-child(even){background-color: #f2f2f2}
+  
+  th {
+    background-color: var(--color-2);
+    color: var(--color-text);
+  }
 
 
 /* ====================================================================

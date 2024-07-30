@@ -22,7 +22,7 @@
                 <div class="nav-child">
                     <div class="dropdown">
                         <div class="projects-wrapper nav-link-wrapper">
-                            <a class="projects-button-item nav-link un" id="project-link">Projects</a>
+                            <a class="projects-button-item nav-link un nav-link-active" id="project-link">Projects</a>
                             <div class="nav-downarrow projects-button-item"><img src="../assets/icons/downarrow.svg" alt="down arrow"></div>
                         </div>
                         <div class="">
@@ -60,7 +60,18 @@
         </div>
         <div class="lulc-context wrapper">
             <div class="side-by-side">
-                <p class="side-text">"But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?"
+                <p class="side-text">
+                    I utilized satellite images to classify five distinct land use and land cover (LULC) classes—water, forest, 
+                    agricultural fields, built-up areas, and barren land—across Lebanon.<br> 
+                    Employing <a class="ext-link" href="https://developers.google.com/earth-engine/">Google Earth Engine</a>, 
+                    I applied supervised machine learning models, specifically Random Forest and CART, as well as an unsupervised model, 
+                    K-means, using approximately 200 training points to classify each pixel of a Landsat 8 image. The resulting classification 
+                    provides a comprehensive spatial representation of the country's diverse landscapes.<br>Additionally, I presented detailed, 
+                    zoomed-in views of two significant regions: Beirut, the capital city, and the fertile Bekaa Valley, which is a major agricultural 
+                    hub, to highlight the specific land use patterns and urban-agricultural interfaces in these areas.<br>It was observed that the 
+                    K-means model performed the worst due to the diversity of the different landscapes, while the supervised models delivered better 
+                    accuracy. Notably, the Random Forest model excelled in distinguishing subtle differences, such as roads from built-up areas and 
+                    forest from irrigated land.   
                 </p>
                 <div class="side-image imgDiv">
                     <img src="../assets/lulc/tcc/fcc_fv.png" alt="Training points map">
@@ -157,9 +168,9 @@
     <script src="../scripts/main.js"></script>
     <footer>
         <div class="footer-links">
-            <a class="ext-link" href="./boiletplate.html">Home</a>
+            <a class="ext-link" href="../../index.html">Home</a>
             <span>|</span>
-            <a class="ext-link" href="./contact.html">Contact</a>
+            <a class="ext-link" href="../../contact.html">Contact</a>
         </div>
         <p>&copy; Copyright 2024. Proudly built and designed by me.</p>
         <div class="footer-logos">

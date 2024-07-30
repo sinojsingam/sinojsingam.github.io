@@ -23,7 +23,7 @@
                 <div class="nav-child">
                     <div class="dropdown">
                         <div class="projects-wrapper nav-link-wrapper">
-                            <a class="projects-button-item nav-link un" id="project-link">Projects</a>
+                            <a class="projects-button-item nav-link un nav-link-active" id="project-link">Projects</a>
                             <div class="nav-downarrow projects-button-item"><img src="../assets/icons/downarrow.svg" alt="down arrow"></div>
                         </div>
                         <div class="">
@@ -69,10 +69,17 @@
         </div>
         <div class="evcs wrapper">
             <div class="side-by-side">
-                <p class="side-text">Lorem ipsum odor amet, consectetuer adipiscing elit. Aenim curae fermentum sollicitudin quisque ut litora sapien. 
-                    Ligula eu ad fermentum; egestas libero aliquam. Quam risus fusce magnis nulla aliquam vitae. 
-                    Turpis sollicitudin hac mus fermentum quam aliquam. Mattis elit maximus diam ultrices suspendisse suscipit. 
-                    Tempor suspendisse consectetur eu turpis volutpat mollis ad, est elementum.</p>
+                <p class="side-text">
+                    Electric vehicles (EVs) are increasingly popular due to their environmental benefits, 
+                    lower operational costs, and advancements in battery technology. Central to the adoption 
+                    and practicality of EVs is the availability and convenience of charging stations, which 
+                    are critical infrastructure for supporting long-distance travel and everyday commuting. 
+                    These stations range from fast chargers, capable of replenishing a vehicle's battery in a short time, 
+                    to standard chargers suited for longer, overnight charging. The expansion of charging networks is vital 
+                    for reducing range anxiety, encouraging more consumers to switch to electric vehicles, and ultimately 
+                    decreasing reliance on fossil fuels. As governments and private entities invest in expanding and enhancing 
+                    these networks, it is crucial to locate optimal locations to establish charging sites for revenue optimization.
+                </p>
                 <div class="side-image">
                     <div class="evcs-image-wrapper">
                         <div class="evcs-image1 imgDiv"><img src="../assets/evcs/car_charging.jpg" alt="image of car charging"></div>
@@ -91,10 +98,12 @@
         </div>
         <div class="methodology wrapper">
             <div class="">
-                <p class="">Lorem ipsum odor amet, consectetuer adipiscing elit. Aenim curae fermentum sollicitudin quisque ut litora sapien. 
-                    Ligula eu ad fermentum; egestas libero aliquam. Quam risus fusce magnis nulla aliquam vitae. 
-                    Turpis sollicitudin hac mus fermentum quam aliquam. Mattis elit maximus diam ultrices suspendisse suscipit. 
-                    Tempor suspendisse consectetur eu turpis volutpat mollis ad, est elementum.
+                <p class="">
+                    We developed a multi-criterial suitablity analysis technique to identify optimal locations for EV charging stations.
+                    We used a combination of GIS data and weighting algorithms to pinpoint sites that have a rich density of amenities,
+                    services, and accessibility to main roads. The collection and analysis of the data such as rasterization was fully
+                    automated and the results could be replicated for any city or region. In this project, we focused on the city of Riga, Latvia.
+                    <br>The methodology involved the following steps:
                 </p>
             </div>
             <div class="workflow-image">
@@ -110,28 +119,38 @@
         </div>
         <div class="results wrapper">
             <div class="side-by-side">
-                <p class="side-text">Lorem ipsum odor amet, consectetuer adipiscing elit. Aenim curae fermentum sollicitudin quisque ut litora sapien. 
-                    Ligula eu ad fermentum; egestas libero aliquam. Quam risus fusce magnis nulla aliquam vitae. 
-                    Turpis sollicitudin hac mus fermentum quam aliquam. Mattis elit maximus diam ultrices suspendisse suscipit. 
-                    Tempor suspendisse consectetur eu turpis volutpat mollis ad, est elementum.
+                <p class="side-text">
+                    I developed an interactive web application that allows users to weight the criteria for optimal site selection based
+                    on their preferences. The application provides a visual representation of the optimal sites and the user can interact with the map
+                    to explore the highest ranked locations. The application also provides a return on investment (ROI) analysis for the selected sites.
                 </p>
-                <div class="side-image imgDiv"><img src="../assets/evcs/riga.png" alt="Map of the optimal EV charging sites"></div>
+                <div class="side-image imgDiv positium">
+                    <img src="../assets/evcs/riga.png" alt="Map of the optimal EV charging sites">
+                    <div class="positium-logo"><img src="../assets/evcs/Positium_logo.png" alt=""></div>
+                </div>
             </div>
             <div class="side-by-side side-right">
-                <p class="side-text">Lorem ipsum odor amet, consectetuer adipiscing elit. Aenim curae fermentum sollicitudin quisque ut litora sapien. 
-                    Ligula eu ad fermentum; egestas libero aliquam. Quam risus fusce magnis nulla aliquam vitae. 
-                    Turpis sollicitudin hac mus fermentum quam aliquam. Mattis elit maximus diam ultrices suspendisse suscipit. 
-                    Tempor suspendisse consectetur eu turpis volutpat mollis ad, est elementum.
+                <p class="side-text">
+                    Each site is ranked based on the criteria weights and the result of the weighted linear combination. 
+                    The user can iterate through different weights and see how the optimal sites change based on the criteria.
+                    A pop-up window provides detailed information about the site and the user can explore the various scores.
                 </p>
-                <div class="side-image imgDiv"><img src="../assets/evcs/pop-up.png" alt="Map of the optimal EV charging sites"></div>
+                <div class="side-image imgDiv positium">
+                    <img src="../assets/evcs/pop-up.png" alt="Map of the optimal EV charging sites">
+                    <div class="positium-logo"><img src="../assets/evcs/Positium_logo.png" alt=""></div>
+                </div>
             </div>
             <div class="side-by-side right">
-                <p class="side-text">Lorem ipsum odor amet, consectetuer adipiscing elit. Aenim curae fermentum sollicitudin quisque ut litora sapien. 
-                    Ligula eu ad fermentum; egestas libero aliquam. Quam risus fusce magnis nulla aliquam vitae. 
-                    Turpis sollicitudin hac mus fermentum quam aliquam. Mattis elit maximus diam ultrices suspendisse suscipit. 
-                    Tempor suspendisse consectetur eu turpis volutpat mollis ad, est elementum.
+                <p class="side-text">
+                    The ROI analysis provides a detailed breakdown of the costs and benefits of establishing a charging station at the selected site.
+                    The user can input the capital expenditures, operational costs, charging capacity and profit margins.
+                    The application calculates the payback period and the return on investment for the selected site based on the user's input and the site's
+                    suitablity index.
                 </p>
-                <div class="side-image imgDiv"><img src="../assets/evcs/roi_graph.png" alt="Map of the optimal EV charging sites"></div>
+                <div class="side-image imgDiv positium">
+                    <div class="positium-logo"><img src="../assets/evcs/Positium_logo.png" alt=""></div>
+                    <img src="../assets/evcs/roi_graph.png" alt="Map of the optimal EV charging sites">
+                </div>
             </div>
         </div>
     </div>
@@ -140,9 +159,9 @@
     <script src="../scripts/main.js"></script>
     <footer>
         <div class="footer-links">
-            <a class="ext-link" href="./boiletplate.html">Home</a>
+            <a class="ext-link" href="../../index.html">Home</a>
             <span>|</span>
-            <a class="ext-link" href="./contact.html">Contact</a>
+            <a class="ext-link" href="../../contact.html">Contact</a>
         </div>
         <p>&copy; Copyright 2024. Proudly built and designed by me.</p>
         <div class="footer-logos">

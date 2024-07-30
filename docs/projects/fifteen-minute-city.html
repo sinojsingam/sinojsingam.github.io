@@ -21,7 +21,7 @@
                 <div class="nav-child">
                     <div class="dropdown">
                         <div class="projects-wrapper nav-link-wrapper">
-                            <a class="projects-button-item nav-link un" id="project-link">Projects</a>
+                            <a class="projects-button-item nav-link un nav-link-active" id="project-link">Projects</a>
                             <div class="nav-downarrow projects-button-item"><img src="../assets/icons/downarrow.svg" alt="down arrow"></div>
                         </div>
                         <div class="">
@@ -59,57 +59,137 @@
         </div>
         <div class="wrapper">
             <h1 class="title">Context</h1>
-        </div>
-        <div class=" wrapper" style="display: flex; flex-direction: column; align-items: center;">
             <p class="text">The concept of a 15-minute city is a city where all the essential services and amenities are within a 15-minute walk or bike ride 
                 from one's home. This concept is gaining popularity as a way to create more sustainable and livable cities. In this project, we will explore
-                how to create a 15-minute city in Ihaste, a neighborhood in Tartu, Estonia.
+                how to create a 15-minute city in Ihaste, a neighborhood in Tartu, Estonia. 
+                Ihaste has immense untapped economic and recreational potential. By adding more
+                facilities and services, it has the ability to become a self-sufficient community that relies less on
+                cars and more on sustainable methods of transportation. By providing more attractive meeting
+                spaces such as high quality green spaces, cafes, restaurants, etc., we plan to encourage
+                neighborhood cohesion in Ihaste's community.
             </p>
+        </div>
+        <div class=" wrapper" style="display: flex; flex-direction: column; align-items: center;">
             <div class="side-image imgDiv" style="max-width: 20vw;">
                 <img src="../assets/ihaste/ihaste_overview.jpg" alt="">
             </div>
 
         </div>
         <div class="wrapper">
-            <h1 class="title">Data</h1>
-        </div>
-        <div class="wrapper">
+            <h1 class="title">Methodology</h1>
+            <h2 class="title">Accessibility analysis</h2>
+            <p class="text">
+                Given the lack of amenities and services, where Ihaste only has one supermarket and one pharmacy, 
+                we conducted an accessibility analysis to identify a more central location for a potential community center in Vana-Ihaste.
+                We aimed to find a location that would be easily accessible to all residents in Ihaste. Therefore, we used network analysis coupled
+                with the following data to identify the optimal location.
+            </p>
+            <table>
+                <tr style="font-weight: 600;">
+                    <th>Data</th>
+                    <th>Description</th>
+                    <th>Source</th>
+                </tr>
+                <tr>
+                    <td>Population Data</td>
+                    <td>
+                    <p>
+                        <span style="font-weight: 600;">File format:</span> Raster<br>
+                        <span style="font-weight: 600;">Spatial resolution:</span> 100 m<br>
+                        <span style="font-weight: 600;">Relevant attribute:</span> Total population,
+                        Total of age groups, gender
+                    </p>
+                    </td>
+                    <td><a class="ext-link" href="https://andmed.stat.ee/en/stat">
+                    Statistics Estonia (2021)
+                    </a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Cadastral Unit Boundary</td>
+                    <td>
+                        <p>
+                            <span style="font-weight: 600;">File format:</span> Shapefile, Polygon<br>
+                            <span style="font-weight: 600;">Relevant attribute:</span> Intended land use
+                        </p>
+                    </td>
+                    <td><a class="ext-link" href="https://geoportaal.maaamet.ee/eng/Spatial-Data/Cadastral-Data-p310.html">
+                        Estonian Land Board (2020)
+                    </a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Road Network</td>
+                    <td>
+                        <p>
+                            <span style="font-weight: 600;">File format:</span> Shapefile, Polylines<br>
+                            <span style="font-weight: 600;">Relevant attribute:</span> Geometry, Network analysis
+                        </p>
+                    </td>
+                    <td>
+                        <a class="ext-link" href="https://geohub.tartulv.ee/datasets/Tartu::li-teed/about/">
+                        Tartu linna geoHUB (2023)
+                        </a>
+                    </td>
+                </tr>
+            </table>
+            <h2 class="title">Algorithms</h2>
+            <h2 class="title">Gravity model</h2>
+            <p class="text">
+                The <a class="ext-link" href="https://doi.org/10.1068/b250345">Gaussian two-step floating catchment area (2SFCA) model</a> is a 
+                spatial accessibility measure that evaluates access 
+                to services by accounting for both the supply and demand within a region. It refines traditional catchment area 
+                approaches by applying a Gaussian distance decay function, which more accurately represents the decreasing 
+                accessibility of services as distance increases, thus providing a nuanced understanding of spatial equity in resource distribution.
+            </p>
+            <h2 class="title">Routing engine</h2>
             <p>
-                <p class="text">To create a 15-minute city in Ihaste, we will need data on the location of essential services and amenities, such as grocery stores, 
-                    schools, parks, and public transportation stops. We will also need data on the location of residential buildings in Ihaste. This data will help us 
-                    identify areas that are currently underserved and in need of new services and amenities.
-                </p>
-                <p class="text">The data used in this project includes:</p>
-                <ul class="text">
-                    <li>OpenStreetMap data for Tartu, Estonia</li>
-                    <li>Building footprint data for Ihaste</li>
-                    <li>Public transportation stop data for Tartu</li>
-                    <li>Land use data for Tartu</li>
-                </ul>
+                The <a class="ext-link" href="https://github.com/conveyal/r5">R5 routing engine</a> is a multimodal transport routing system that 
+                optimizes routes across various modes of transportation, including walking, cycling, driving, and public transit. It efficiently 
+                computes travel times and routes by using detailed street and transit network data, supporting complex itineraries and enabling 
+                accurate travel time predictions and route planning.
             </p>
         </div>
         <div class="wrapper">
-            <h1 class="title">Results</h1>
         </div>
-        <div class="wrapper side-by-side">
-            <div class="side-text">
-                <h2 class="subtitle">1. Mapping essential services and amenities</h2>
-                <p class="text">We mapped the location of grocery stores, schools, parks, and public transportation stops in Ihaste. This map shows the current 
-                    distribution of essential services and amenities in the neighborhood.
-                </p>
-            </div>
-            <div class="side-image imgDiv">
-                <img src="../assets/ihaste/access.png" alt="">
+        <div class="wrapper">
+            <h1 class="title">Results</h1>
+            <div class="side-by-side">
+                <div class="side-text">
+                    <p class="text">
+                        Based on the accessibility analysis, we were able to quantify the accessibility indices (accix)
+                        for each of the exisiting public green spaces  (PGS) in Ihaste. We found that the two of the largest available 
+                        PGS in Ihaste are suitable options to build a community center in Ihaste. The community center would serve as a public area
+                        with mixed-use facilities and shared mobility stations to enhance social cohesion in the area. Out of the 1362 residents in Ihaste,
+                        84% of the residents would have a walking distance of less than 15 minutes to the first proposed community center, while 
+                        99% of the residents would have a walking distance of to the second community center.
+                    </p>
+                </div>
+                <div class="side-image imgDiv">
+                    <img src="../assets/ihaste/access.png" alt="">
+                </div>
             </div>
         </div>
         <div class="wrapper">
             <h1 class="title">Proposals</h1>
+            <p class="text">We provided two different options for a much-needed community center in Vana-Ihaste and
+                evaluated the best location depending on population distribution, density and available space.
+                We suggested the second option to be the preferred location for the center because, among
+                others, it has the potential for expansion and can be easily accessed by both Uus- and Vana-
+                Ihaste residents.</p>
         </div>
         <div class="wrapper side-by-side side-right">
             <div class="side-text">
-                <h2 class="subtitle">Proposal 1.</h2>
-                <p class="text">We propose creating new public spaces in Ihaste, such as parks and plazas, to provide residents with more opportunities for 
-                    recreation and social interaction. These public spaces will help create a more vibrant and livable neighborhood.
+                <h2 class="title">Option 1.</h2>
+                <p class="text">
+                    The first plan involves the use of about 4 ha of
+                    the available land to develop the entire
+                    infrastructure for the community center
+                    complex. The final product would be a main
+                    building and several commercial buildings (for
+                    shops/cafés/bars/restaurants, etc.), coupled
+                    with several sports fields and entertainment
+                    options, such as a playground for kids.
                 </p>
             </div>
             <div class="side-image imgDiv">
@@ -118,9 +198,15 @@
         </div>
         <div class="wrapper side-by-side">
             <div class="side-text">
-                <h2 class="subtitle">Proposal 2.</h2>
-                <p class="text">We propose creating new public spaces in Ihaste, such as parks and plazas, to provide residents with more opportunities for 
-                    recreation and social interaction. These public spaces will help create a more vibrant and livable neighborhood.
+                <h2 class="title">Option 2.</h2>
+                <p class="text">
+                    Meanwhile, the second plan, for option 2, is a
+                    community center inside a single building of
+                    about 1.5 ha. The building would be served with
+                    a sauna, stores, a supermarket, restaurants, an
+                    arcade and a playground, a cinema and a
+                    theater room, as well as a clinic and a diverse
+                    garden in the center of the building.
                 </p>
             </div>
             <div class="side-image imgDiv">
@@ -137,9 +223,9 @@
     <script src="../scripts/main.js"></script>
     <footer>
         <div class="footer-links">
-            <a class="ext-link" href="./boiletplate.html">Home</a>
+            <a class="ext-link" href="../../index.html">Home</a>
             <span>|</span>
-            <a class="ext-link" href="./contact.html">Contact</a>
+            <a class="ext-link" href="../../contact.html">Contact</a>
         </div>
         <p>&copy; Copyright 2024. Proudly built and designed by me.</p>
         <div class="footer-logos">
