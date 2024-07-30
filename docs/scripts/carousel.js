@@ -1,7 +1,7 @@
 //slide show effect
 
-let slideIndex = [1,1,1,1]; //initial slide
-let slideId = ["mySlides1", "mySlides2", "mySlides3", "mySlides4"];
+let slideIndex = [1,1,1,1,1]; //initial slide
+let slideId = ["mySlides1", "mySlides2", "mySlides3", "mySlides4", "mySlides5"];
 
 
 
@@ -9,13 +9,14 @@ try {
     showSlides(1, 0);
     showSlides(1, 1);
     showSlides(1, 2);
+    showSlides(1, 3);
   } catch (error) {
     console.error(error);
   }
 
 
 try {
-    showSlides(1, 3);
+    showSlides(1, 4);
   } catch (error) {
     console.error(error);
   }

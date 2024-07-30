@@ -56,7 +56,6 @@
     -moz-box-sizing: border-box; 
     -webkit-box-sizing: border-box; 
      box-sizing: border-box;
-     scroll-behavior: smooth;
 }
 
  html, body, div, span, applet, object,
@@ -86,6 +85,12 @@
  * # GLOBAL STYLES
  * -------------------------------------------------------------------- */
 
+br {
+content: '\A';
+display: contents;
+white-space: pre;
+}
+
 .wrapper{
     padding: 1em 5em;
     font-family: "Montserrat", sans-serif;
@@ -95,15 +100,18 @@
     display: flex;
     max-width: 100%;
     padding: 1em 0em;
-    gap: 0.5em;
+    gap: 1em;
 }
 .graph-side-by-side{
     display: block;
 }
 .side-text, .side-image {
+    display: flex;
+    flex-direction: column;
     flex-basis: 50%; /* Each takes up half the space */
     flex-grow: 1;
     flex-shrink: 1;
+    gap: 0.5em;
   }
 
 .side-text{
@@ -698,9 +706,17 @@ table {
 /* ====================================================================
  * # CAROUSEL STYLES
  * -------------------------------------------------------------------- */
-.mySlides1, .mySlides2, .mySlides3, .mySlides4 {display: none}
+.mySlides1, .mySlides2, .mySlides3, .mySlides4, .mySlides5 {display: none}
 
 img {vertical-align: middle;}
+
+.tcc-separate{
+    display: flex;
+    justify-content: space-between;
+}
+.tcc-slideshow{
+    display: none;
+}
 
 /* Slideshow container */
 .slideshow-container {
@@ -738,6 +754,11 @@ img {vertical-align: middle;}
   color: black;
 }
 
+.carousel-caption{
+    text-align: center;
+    margin: 1em;
+}
+
 /* ====================================================================
  * # MOBILE STYLES
  * -------------------------------------------------------------------- */
@@ -767,6 +788,14 @@ img {vertical-align: middle;}
         width: 100%;
         padding: 0em 5em;
     }
+
+    .tcc-separate{
+        display: none;
+    }
+    .tcc-slideshow{
+        display: block;
+    }
+
 }
 
  /* Large devices (laptops/desktops, 992px and up) */
