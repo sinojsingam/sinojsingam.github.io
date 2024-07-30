@@ -80,7 +80,7 @@
                     assess various landscape metrics to provide insight into the deteriorating habitat quality
                     for jaguars and large mammals alike
                 
-                    <br><br>We used Google Earth Engine to access and analyze the following data sources for deforestation activities between 2005 and
+                    <br><br>Similar to <a class="ext-link" href="../projects/landuse-classification.html">another project</a>, we used Google Earth Engine to access and analyze the following data sources for deforestation activities between 2005 and
                     2011:<br></p>
                     <br><ul class="data-sources">
                         <li>Landsat 5 images between 2005 and 2011 were used to extract land use land cover
@@ -100,9 +100,9 @@
         </div>
         <div class="results-wrapper wrapper" style="background-color: antiquewhite;">
             <h1 class="title">Results</h1>
-            <div class="side-by-side">
+            <div class="graph-side-by-side">
                 <div class="side-image">
-                    <canvas id="degradation-chart" width="600"></canvas>
+                    <canvas id="degradation-chart" max-width="300px"></canvas>
                 </div>
                 <div class="side-text">
                     <p>The resulting graph distinguishes forested parcels from non-forested ones. The decrease in
@@ -120,11 +120,11 @@
                 </div>
             </div>
         </div>
-        <div class="side-by-side wrapper" style="background-color: antiquewhite;">
-            <div class="">
+        <div class="graph-side-by-side wrapper" style="background-color: antiquewhite;">
+            <div class="side-text">
                 <h1 class="title">Validation Grid Analysis for Classifier Performance Evaluation</h1>
                 <div class="side-image imgDiv">
-                    <img src="../assets/forest/gridpoints.png" alt="">
+                    <img id="grid-points-map" src="../assets/forest/gridpoints.png" alt="">
                 </div>
                 <p class="text">Throughout the 87 points used for the grid, all
                     points that were validated not to be degraded
@@ -132,13 +132,13 @@
                     the more the area became deforested, the
                     lower the accuracy of the classified maps.</p>
             </div>
-            <div class="side-image">
+            <div class="side-image validationGraph">
                 <h1 class="title">Validation measurements</h1>
                 <p class="text">The classification results show a decreasing
                     trend, where 2005 (99% accuracy) had the
                     highest accuracy, and 2011 had the lowest
                     (72% accuracy).</p>
-                <canvas id="validation-chart" width="200"></canvas>
+                <canvas id="validation-chart" ></canvas>
             </div>
         </div>
         <div class="degradation-discussion wrapper">

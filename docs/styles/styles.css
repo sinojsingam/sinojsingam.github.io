@@ -87,37 +87,52 @@
  * -------------------------------------------------------------------- */
 
 .wrapper{
-    padding: 1em 20em;
+    padding: 1em 5em;
     font-family: "Montserrat", sans-serif;
     font-weight: 300;
 }
 .side-by-side{
     display: flex;
+    max-width: 100%;
+    padding: 1em 0em;
+    gap: 0.5em;
 }
+.graph-side-by-side{
+    display: block;
+}
+.side-text, .side-image {
+    flex-basis: 50%; /* Each takes up half the space */
+    flex-grow: 1;
+    flex-shrink: 1;
+  }
 
 .side-text{
-    flex-grow: 0;
-    margin: 1em 1em;
+    margin: 0;
     text-align: justify;
+    overflow: hidden;
 }
 .side-right{
     flex-direction: row-reverse;
 }
-.side-image{
-    flex-grow: 4;
-    min-width: 60%;
-    margin: 0.5em 0.5em;
-}
+
 .side-image img{
     width: 100%;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
+    height: auto;
+    max-height: 100%; /* Ensures the image does not exceed its container's height */
+    object-fit: cover;
 }
+.side-by-image, .side-by-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
 #time-series{
     max-width: 70vw;
 }
 
+#grid-points-map{
+    width: 50%;
+}
 
 
 
@@ -500,6 +515,9 @@ mark{
 
 .imgDiv{
     position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
 }
  .loading-screen{
     opacity: 1;
@@ -724,16 +742,15 @@ img {vertical-align: middle;}
  * # MOBILE STYLES
  * -------------------------------------------------------------------- */
 
-
-@media screen and (max-width: 1000px){
-    .side-by-side{
-        display: grid;
-        margin: 2em 0em;
-    }
+@media screen and (max-width: 960px){
     .wrapper{
         padding: 0.5em 2em;
         font-family: "Montserrat", sans-serif;
         font-weight: 300;
+    }
+    .side-by-side{
+        display: block;
+        margin: 2em 0em;
     }
     .skill-grid{
         grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -742,11 +759,37 @@ img {vertical-align: middle;}
         max-width: 90vw;
     }
     .footer-logos{
-        display: block;
-        /* flex-direction: column;
-        align-items: center; */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
     }
     .eu-container{
         width: 100%;
+        padding: 0em 5em;
     }
 }
+
+ /* Large devices (laptops/desktops, 992px and up) */
+ @media only screen and (min-width: 769px) {
+    .wrapper{
+        padding: 0.5em 10em;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 300;
+    }
+
+ }
+
+  /* Extra large devices (large laptops and desktops, 1200px and up) */
+  @media only screen and (min-width: 1500px) {
+      .graph-side-by-side{
+          display: flex;
+          max-width: 100%;
+          padding: 1em 0em;
+          gap: 0.5em;
+      }
+    .wrapper{
+        padding: 0.5em 20em;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 300;
+    }
+  } 
