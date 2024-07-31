@@ -85,14 +85,23 @@
  * # GLOBAL STYLES
  * -------------------------------------------------------------------- */
 
-br {
+/* br {
 content: '\A';
 display: contents;
 white-space: pre;
+} */
+
+.centered-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-grow: 1;
 }
 
 .wrapper{
-    padding: 1em 5em;
+    /* padding: 1em 5em; */
     font-family: "Montserrat", sans-serif;
     font-weight: 300;
 }
@@ -129,10 +138,9 @@ white-space: pre;
     max-height: 100%; /* Ensures the image does not exceed its container's height */
     object-fit: cover;
 }
-.side-by-image, .side-by-text {
+.side-image, .side-text {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
   }
 #time-series{
     max-width: 70vw;
@@ -607,11 +615,12 @@ footer {
     display: flex;
     justify-content: space-around;
     flex-direction: row;
+    align-items: center;
     padding: 2em 0em;
     text-align: left;
 }
 #eu-logo{
-    height: 100px;
+    height: 15vh;
 }
 #gem-desc{
     padding-left: 0.5em; 
@@ -619,12 +628,12 @@ footer {
     align-self: center;
 }
 #uclouvain{
-    width: 300px;
+    height: 10vh;
 }
 #tartu, #itc{
-    width: 100px;
+    width: 7vw;
 }
-.eu-container{display: flex; width: 30%;}
+.eu-container{display: flex; width: 30%; align-items: center;}
 
 /* ====================================================================
  * # Projects header colors
@@ -771,7 +780,6 @@ img {vertical-align: middle;}
     }
     .side-by-side{
         display: block;
-        margin: 2em 0em;
     }
     .skill-grid{
         grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -787,24 +795,37 @@ img {vertical-align: middle;}
     .eu-container{
         width: 100%;
         padding: 0em 5em;
+        padding-bottom: 0.5em;
     }
-
+    #eu-logo{
+        height: 10vh;
+    }
+    #uclouvain{
+        height: 6vh;
+    }
+    #tartu, #itc{
+        width: 10vw;
+    }
     .tcc-separate{
         display: none;
     }
     .tcc-slideshow{
         display: block;
     }
+    .side-image{
+        margin-top: 1em;
+    }
 
 }
 
  /* Large devices (laptops/desktops, 992px and up) */
- @media only screen and (min-width: 769px) {
+ @media only screen and (min-width: 960px) {
     .wrapper{
-        padding: 0.5em 10em;
+        padding: 0.5em 5em;
         font-family: "Montserrat", sans-serif;
         font-weight: 300;
     }
+    
 
  }
 

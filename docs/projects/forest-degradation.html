@@ -60,8 +60,8 @@
             </div>
         </div>
         <div class="map-wrapper">
-            <div class="side-by-side" style="justify-content: center;">
-                <div id="time-series" class="side-image imgDiv"><img src="../assets/forest/time_series.gif" alt=""></div>
+            <div class="centered-container">
+                <div id="time-series" class="imgDiv"><img src="../assets/forest/time_series.gif" alt="GIF of deforestation"></div>
             </div>
         </div>
         <div class="side-by-side wrapper">
@@ -101,7 +101,7 @@
         <div class="results-wrapper wrapper" style="background-color: antiquewhite;">
             <h1 class="title">Results</h1>
             <div class="graph-side-by-side">
-                <div class="side-image">
+                <div class="side-image centered-container">
                     <canvas id="degradation-chart" max-width="300px"></canvas>
                 </div>
                 <div class="side-text">
@@ -123,7 +123,7 @@
         <div class="graph-side-by-side wrapper" style="background-color: antiquewhite;">
             <div class="side-text">
                 <h1 class="title">Validation Grid Analysis for Classifier Performance Evaluation</h1>
-                <div class="side-image imgDiv">
+                <div class="imgDiv centered-container">
                     <img id="grid-points-map" src="../assets/forest/gridpoints.png" alt="">
                 </div>
                 <p class="text">Throughout the 87 points used for the grid, all
@@ -138,7 +138,9 @@
                     trend, where 2005 (99% accuracy) had the
                     highest accuracy, and 2011 had the lowest
                     (72% accuracy).</p>
-                <canvas id="validation-chart" ></canvas>
+                <div class="centered-container">
+                    <canvas id="validation-chart"></canvas>
+                </div>
             </div>
         </div>
         <div class="degradation-discussion wrapper">
