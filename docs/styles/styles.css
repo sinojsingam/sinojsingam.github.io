@@ -173,6 +173,13 @@ white-space: pre;
     align-items: center;
     text-align: center;
 }
+.intro-wrapper h1{
+    font-family: "Poiret One", sans-serif;
+    font-size: 18pt;
+    font-weight: 900;
+    color: var(--color-text);
+    text-shadow: 1px 1px 1px #000;
+}
 
 /* ====================================================================
  * # PROFILE SECTION
@@ -373,6 +380,7 @@ white-space: pre;
     padding-left: 0.5em;
     padding-right: 0.5em;
     padding-bottom: 0.25em;
+    color: var(--color-text);
 }
 
 .nav-link{
@@ -381,7 +389,6 @@ white-space: pre;
     background-color: none;
     font-family: "Montserrat", sans-serif;
     text-decoration: none;
-    color: var(--color-text);
     transition: 0.1s;
     z-index: 9999;
     font-size: 10pt;
@@ -468,6 +475,93 @@ white-space: pre;
     font-weight: 600;
 }
 
+/* ====================================================================
+ * # MOBILE NAV BAR SECTION
+ * -------------------------------------------------------------------- */
+
+.mobile-navbar-wrapper{
+    display: none;
+    position: fixed;
+    background-color: var(--color-2);
+    border-bottom: var(--color-1) 1.5px solid;
+    width: 100%;
+    height: 60px;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.mobile-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5em 1em;
+    height: 100%;
+}
+.mobile-link{
+    font-size: 14pt;
+}
+.mobile-nav-link-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.option-bars{
+    display: flex;
+    flex-direction: column;
+    transition: 0.5s;
+}
+
+.bar1, .bar2, .bar3 {
+    width: 30px;
+    height: 2px;
+    background-color: var(--color-text-light);
+    margin: 3px 0;
+    transition: 0.5s;
+}
+.bar1.change {
+    -webkit-transform: rotate(-45deg) translate(-1px, 1px);
+    transform: rotate(-45deg) translate(-1px, 1px);
+  }
+.bar2.change {opacity: 0;}
+.bar3.change {
+-webkit-transform: rotate(43deg) translate(4px, 4px);
+transform: rotate(43deg) translate(4px, 4px);
+}
+.nav-menu-slider{
+    position: fixed;
+    top: 0;
+    height: 100%;
+    left: -250px;
+    width: 250px;
+    background-color: var(--color-2-dark);
+    transition: 0.5s;
+}
+.nav-slider-active{
+    left: 0;
+}
+.slider-nav-links{
+    display: flex;
+    flex-direction: column;
+    padding: 2em;
+    gap: 1.5em;
+}
+.slider-nav-links h1{color: aliceblue;}
+
+.slider-nav-links a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 12pt;
+    font-family: "Montserrat", sans-serif;
+    transition: 0.3s;
+}
+.project-mobile-active{
+    background-color: var(--color-4);
+    font-weight: 600;
+    padding: 0.6em;
+}
 
 /* ====================================================================
  * # ANIMATIONS
@@ -773,6 +867,17 @@ img {vertical-align: middle;}
  * -------------------------------------------------------------------- */
 
 @media screen and (max-width: 960px){
+    .navbar{
+        display: none;
+    }
+    .mobile-navbar-wrapper{
+        display: block;
+        z-index: 9999;
+    }
+    .intro-wrapper{
+        padding-top: 60px;
+    }
+
     .wrapper{
         padding: 0.5em 2em;
         font-family: "Montserrat", sans-serif;

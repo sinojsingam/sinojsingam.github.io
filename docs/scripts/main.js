@@ -1,18 +1,28 @@
 
-// Dropdown menu toggle
-const dropdownToggle = document.querySelector('.dropdown');
-const dropdownMenu = document.querySelector('.dropdown-content');
-// // Toggle dropdown menu on touch/click
-dropdownToggle.addEventListener('click', function() {
-  dropdownMenu.style.display = 'block';
+// Dropdown menu mobile
+const navbar = document.getElementById('mobile-nav-button');
+const slider = document.getElementById('mobile-navbar-slider');
+const bars = document.querySelectorAll('.bar');
+navbar.addEventListener('click', function() {
+  bars.forEach(bar => { bar.classList.toggle('change'); });
+  slider.classList.toggle('nav-slider-active');
+    // Move the button along with the slider
+    if (slider.classList.contains('nav-slider-active')) {
+      navbar.style.transform = 'translateX(250px)';
+    } else {
+      navbar.style.transform = 'translateX(0)';
+    }
 });
 
-  // Hide dropdown menu if clicking outside of it
+// Close the slider if clicking outside
 document.addEventListener('click', function(event) {
-  if (!dropdownToggle.contains(event.target) && !dropdownMenu.contains(event.target)) {
-    dropdownMenu.style.display = 'none';
+  if (!slider.contains(event.target) && !navbar.contains(event.target)) {
+      bars.forEach(bar => { bar.classList.remove('change'); });
+      slider.classList.remove('nav-slider-active');
+      navbar.style.transform = 'translateX(0)';
   }
 });
+
 // Collapsible div section
 var coll = document.getElementsByClassName("collapsible");
 // var p = document.getElementsByClassName(".work-title p");
