@@ -77,8 +77,6 @@
      vertical-align: baseline;
      font: 1em "Montserrat" sans-serif;
      color: var(--color-text);
-
-     
 }
 
 /* ====================================================================
@@ -98,6 +96,9 @@ white-space: pre;
     align-items: center;
     align-content: center;
     flex-grow: 1;
+}
+.centered-container > h1 {
+    align-self:flex-start;
 }
 
 .wrapper{
@@ -149,6 +150,17 @@ white-space: pre;
 #grid-points-map{
     width: 50%;
 }
+
+.stand-alone-image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 100%;
+}
+
+
 
 
 
@@ -390,7 +402,7 @@ white-space: pre;
     font-family: "Montserrat", sans-serif;
     text-decoration: none;
     transition: 0.1s;
-    z-index: 9999;
+    z-index: 996;
     font-size: 10pt;
 
 }
@@ -475,6 +487,10 @@ white-space: pre;
     font-weight: 600;
 }
 
+.stand-alone-image img{
+    max-width: 300px;
+}
+
 /* ====================================================================
  * # MOBILE NAV BAR SECTION
  * -------------------------------------------------------------------- */
@@ -486,17 +502,20 @@ white-space: pre;
     border-bottom: var(--color-1) 1.5px solid;
     width: 100%;
     height: 60px;
+    max-height: calc(100vh - 9rem);
     top: 0;
-    left: 0;
     overflow: hidden;
+    z-index: 10;
 }
 
 .mobile-nav{
     display: flex;
     justify-content: space-between;
+    overflow-y: auto;
     align-items: center;
     padding: 0.5em 1em;
-    height: 100%;
+    /* height: 100%; */
+    
 }
 .mobile-link{
     font-size: 14pt;
@@ -512,6 +531,7 @@ white-space: pre;
     display: flex;
     flex-direction: column;
     transition: 0.5s;
+    z-index: 9999;
 }
 
 .bar1, .bar2, .bar3 {
@@ -521,24 +541,37 @@ white-space: pre;
     margin: 3px 0;
     transition: 0.5s;
 }
+
 .bar1.change {
-    -webkit-transform: rotate(-45deg) translate(-1px, 1px);
-    transform: rotate(-45deg) translate(-1px, 1px);
+    -webkit-transform: rotate(-45deg) translate(-5px, 6px);
+    transform: rotate(-45deg) translate(-5px, 6px);
+    background-color: var(--color-2);
   }
-.bar2.change {opacity: 0;}
+.bar2.change {opacity: 0;background-color: var(--color-2);}
 .bar3.change {
--webkit-transform: rotate(43deg) translate(4px, 4px);
-transform: rotate(43deg) translate(4px, 4px);
+    -webkit-transform: rotate(45deg) translate(-5px, -5px);
+    transform: rotate(45deg) translate(-5px, -5px);
+    background-color: var(--color-2);
+}
+
+#mobile-navbar-slider{
+    top: 0;
+    bottom: 0;
 }
 .nav-menu-slider{
     position: fixed;
-    top: 0;
-    height: 100%;
+    overflow-y: auto;
     left: -250px;
     width: 250px;
     background-color: var(--color-2-dark);
+    opacity: 2;
     transition: 0.5s;
+    z-index: 999;
 }
+
+.nav-menu-slider::-webkit-scrollbar {
+    display: none;
+  }
 .nav-slider-active{
     left: 0;
 }
@@ -872,7 +905,7 @@ img {vertical-align: middle;}
     }
     .mobile-navbar-wrapper{
         display: block;
-        z-index: 9999;
+        overflow: hidden;
     }
     .intro-wrapper{
         padding-top: 60px;
@@ -903,13 +936,13 @@ img {vertical-align: middle;}
         padding-bottom: 0.5em;
     }
     #eu-logo{
-        height: 10vh;
+        max-height: 80px;
     }
     #uclouvain{
-        height: 6vh;
+       max-height: 80px;
     }
     #tartu, #itc{
-        width: 10vw;
+        width: 20%;
     }
     .tcc-separate{
         display: none;
@@ -919,6 +952,9 @@ img {vertical-align: middle;}
     }
     .side-image{
         margin-top: 1em;
+    }
+    .stand-alone-image img{
+        max-width: 100%;
     }
 
 }
@@ -947,4 +983,5 @@ img {vertical-align: middle;}
         font-family: "Montserrat", sans-serif;
         font-weight: 300;
     }
+
   } 

@@ -6,12 +6,12 @@ const bars = document.querySelectorAll('.bar');
 navbar.addEventListener('click', function() {
   bars.forEach(bar => { bar.classList.toggle('change'); });
   slider.classList.toggle('nav-slider-active');
-    // Move the button along with the slider
-    if (slider.classList.contains('nav-slider-active')) {
-      navbar.style.transform = 'translateX(250px)';
-    } else {
-      navbar.style.transform = 'translateX(0)';
-    }
+    // // Move the button along with the slider
+    // if (slider.classList.contains('nav-slider-active')) {
+    //   navbar.style.transform = 'translateX(250px)';
+    // } else {
+    //   navbar.style.transform = 'translateX(0)';
+    // }
 });
 
 // Close the slider if clicking outside

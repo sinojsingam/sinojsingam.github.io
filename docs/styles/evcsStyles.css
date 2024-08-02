@@ -12,21 +12,7 @@
     flex-grow: 4;
 }
 
-.workflow-image{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    align-content: center;
-    flex-grow: 1;
-}
 
-.workflow-image img{
-    max-width: 60vh;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
 .positium{
     position: relative;
 }

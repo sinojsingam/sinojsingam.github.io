@@ -79,10 +79,129 @@
                     <h1 class="welcome-text-section">Point-wise classification of 3D data</h1>
                 </div>
                 <div id="welcome-text">
-                    <p class="montserrat-font">An initial step for establishing a digital twin in Louvain-la-Neuve</p>
+                    <p class="montserrat-font">Multi-scale classification of LAS data</p>
                 </div>
             </div>
         </div>
+        <div class="wrapper">
+            <h1 class="title">Introduction</h1>
+            <div class="">
+                <p class="text" style="align-self: flex-start;">
+                    As my master's thesis, I worked on the classification of point cloud data. The data was collected using photogrammetry 
+                    and was in the form of LAS files. The data was collected in the city of Tartu, Estonia. The goal of the project was to 
+                    classify the point cloud data into different classes such as buildings, trees, roads, etc using open-source software. The classification was done using 
+                    a multi-scale approach. The project was done in collaboration with the University of Tartu and the University of UCLouvain.
+                    The study area was the city of Louvain-la-Neuve, Belgium. A single tile from the city was used for establishing classification
+                    machine-learning model.
+                </p>
+            </div>
+            <div class="stand-alone-image imgDiv">
+                <img class="" src="../assets/pcc/studyArea.png" alt="">
+                <p class="image-caption">Study area tile used for classificaiton</p>
+            </div>
+        </div>
+        <div class="wrapper">
+            <div class="side-by-side">
+                <div class="side-text">
+                    <p class="side-text">
+                        First, subsets of the data were extracted for manual classification.
+                        Cloth simulation filter (CSF) was used to isolate the ground points and the rest of the points were classified manually. 
+                        Then, manual classification was done using the open-source software CloudCompare. The classified points were then used to train 
+                        the Random Forest machine-learning model.
+                    </p>
+                    <table>
+                        <tr>
+                            <th>Classification Label</th>
+                            <th>Number of points labelled</th>
+                        </tr>
+                        <tr>
+                            <td>Ground</td>
+                            <td>10,325,971</td>
+                        </tr>
+                        <tr>
+                            <td>Low Vegetation</td>
+                            <td>1,805,167</td>
+                        </tr>
+                        <tr>
+                            <td>Medium Vegetation</td>
+                            <td>19,715,279</td>
+                        </tr>
+                        <tr>
+                            <td>High Vegetation</td>
+                            <td>1,683,506</td>
+                        </tr>
+                        <tr>
+                            <td>Buildings</td>
+                            <td>11,850,092</td>
+                        </tr>
+                        <tr>
+                            <td>Vehicles</td>
+                            <td>637,273</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="side-image imgDiv">
+                    <img class="side-image" src="../assets/pcc/manuallyClassified2.png" alt="Map showing the manually classified subset locations">
+                </div>
+            </div>
+        </div>
+        <div class="wrapper">
+            <h1 class="title">Methodology</h1>
+            <p class="text">
+                The classification was based on three intrinsic features that could describe each point's classification.
+                The height of the point, the reflectance value (color) of the point and the geometric features of the point were used to classify the points.
+                Geometric values such as omnivariance and verticality were calculated for each point by querying the neighborhood of the point and 
+                performing a principal component analysis. The prediction was done using the Random Forest machine-learning model.
+            </p>
+        </div>
+        <div class="wrapper">
+            <h1 class="title">Workflow</h1>
+            <div class="stand-alone-image imgDiv">
+                <img class="" src="../assets/pcc/pcc-workflow.png" alt="">
+                <p class="image-caption">Workflow of the project</p>
+            </div>
+        </div>
+        <div class="wrapper">
+            <h1 class="title">Results</h1>
+            <div class="side-by-side">
+                <div class="side-text">
+                    <p class="side-text">
+                        The Random Forest model was trained using the manually classified points. The model was then used to classify the rest of the points. 
+                        The classification results were then compared with the manually classified points. The classification accuracy was calculated using the 
+                        confusion matrix. The overall accuracy of the classification was 94%.
+                        Overall, the model was capable of pinpointing most buildings’ facades and rooftops alongside vegetation and vehicles. 
+                        However, some misidentifications occurred within actual ground points and roof tops mainly. Mostly roads and parking lots were misclassified as rooftops, 
+                        while one building had its unconventionally shaped roof classified as vehicle points. Therefore, the model was further improved by
+                        removing ground points and retraining the model.
+                    </p>
+                </div>
+                <div class="side-image imgDiv">
+                    <img class="" src="../assets/pcc/with-ground.png" alt="Classification results">
+                </div>
+            </div>
+            <div class="side-by-side side-right">
+                <div class="side-text">
+                    <p>
+                        The extraction of roofs was expectedly capable of classifying roof points more accurately 
+                        as opposed to the model training on both ground and roof points due to the lack of confusion, 
+                        however some low height points were misclassified 
+                        as roofs. Nonetheless, it is observable that the performance of the model surpassed that of the previous one since 
+                        roofs and facades were distinctly classified.
+
+                    </p>
+                </div>
+                <div class="side-image">
+                    <img src="../assets/pcc/without-ground.png" alt="Classification results without ground points">
+                </div>
+            </div>
+        </div>
+        <div class="wrapper">
+
+        </div>
+
+
+
+
     </div>
 
         <!-- Scripts -->
