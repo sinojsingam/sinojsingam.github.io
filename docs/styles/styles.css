@@ -902,7 +902,7 @@ img {vertical-align: middle;}
  * # MOBILE STYLES
  * -------------------------------------------------------------------- */
 
-@media screen and (max-width: 960px){
+@media only screen and (max-width: 1200px){
     .navbar{
         display: none;
     }
@@ -963,7 +963,7 @@ img {vertical-align: middle;}
 }
 
  /* Large devices (laptops/desktops, 992px and up) */
- @media only screen and (min-width: 960px) {
+ @media only screen and (min-width: 1201px) {
     .wrapper{
         padding: 0.5em 5em;
         font-family: "Montserrat", sans-serif;
