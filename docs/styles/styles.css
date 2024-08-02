@@ -136,8 +136,7 @@ white-space: pre;
 .side-image img{
     width: 100%;
     height: auto;
-    max-height: 100%; /* Ensures the image does not exceed its container's height */
-    object-fit: cover;
+    max-height: 100%;
 }
 .side-image, .side-text {
     display: flex;
@@ -488,8 +487,9 @@ white-space: pre;
 }
 
 .stand-alone-image img{
-    max-width: 300px;
+    max-width: 60%;
 }
+
 
 /* ====================================================================
  * # MOBILE NAV BAR SECTION
@@ -786,6 +786,9 @@ footer {
 }
 #pcc-intro{
     background-color: #c6ff9e;
+}
+#resume-intro{
+    background-color: #ffffea;
 }
 
 /* ====================================================================
