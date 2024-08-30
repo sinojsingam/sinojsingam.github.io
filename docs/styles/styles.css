@@ -316,9 +316,6 @@ white-space: pre;
     align-content: center;
     height: 5px;
 }
-#skill-grid-item-1:hover + #skill-description-1{
-    display: block;
-}
 /* ====================================================================
  * # SECTION TITLE & DIVIDER
  * -------------------------------------------------------------------- */
@@ -859,9 +856,10 @@ img {vertical-align: middle;}
 
 /* Slideshow container */
 .slideshow-container {
-  max-width: 800px;
+  width: 700px;
   position: relative;
   margin: auto;
+  align-content: center;
 }
 
 /* Next & previous buttons */
