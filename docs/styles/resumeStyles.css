@@ -206,10 +206,34 @@
 }
 
 .slideshow-container {
-    height: 560px;
+    max-height: 560px;
 }
 
 .slideshow-container img {
     width: 10%;
     height: auto;
 }
+
+/* ====================================================================
+ * # MOBILE STYLES
+ * -------------------------------------------------------------------- */
+
+ @media only screen and (max-width: 1200px){
+    .content-wrapper{display: block;}
+    .language-wrapper{
+        padding: 0em 0.5em;
+    }
+}
+
+ /* Large devices (laptops/desktops, 992px and up) */
+ @media only screen and (min-width: 1201px) {
+    
+    
+
+ }
+
+  /* Extra large devices (large laptops and desktops, 1200px and up) */
+  @media only screen and (min-width: 1500px) {
+    
+
+  } 

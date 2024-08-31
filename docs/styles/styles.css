@@ -220,6 +220,7 @@ white-space: pre;
     background-color: var(--color-2);
     height: auto;
     position: relative;
+    padding-bottom: 2em;
 }
 
 .skill-container{
@@ -316,6 +317,45 @@ white-space: pre;
     align-content: center;
     height: 5px;
 }
+/* ====================================================================
+ * # ACHIEVEMENTS SECTION
+ * -------------------------------------------------------------------- */
+
+#s-achievements{
+    background-color: #f6eabe;
+    height: auto;
+    position: relative;
+    padding-top: 2em;
+    padding-bottom: 2em;
+}
+.ach-container{
+    display: flex;
+    align-items: center;
+}
+.ach-block{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding: 1em 1em 1em 2em;
+}
+.ach-img{
+    height: 70px;
+}
+.ach-title{
+    font-family: "Poiret One", sans-serif;
+    font-size: 16pt;
+    font-weight: 900;
+    color: var(--color-text);
+    padding-bottom: 0.2em;
+}
+.ach-subtitle{
+    font-family: "Poiret One", sans-serif;
+    font-size: 12pt;
+    font-weight: 300;
+    color: var(--color-text);
+    padding-bottom: 0.5em;
+}
+
 /* ====================================================================
  * # SECTION TITLE & DIVIDER
  * -------------------------------------------------------------------- */
@@ -510,8 +550,9 @@ white-space: pre;
     justify-content: space-between;
     overflow-y: auto;
     align-items: center;
+    align-content: center;
+    height: 100%;
     padding: 0.5em 1em;
-    /* height: 100%; */
     
 }
 .mobile-link{
@@ -785,8 +826,9 @@ footer {
     background-color: #c6ff9e;
 }
 #resume-intro{
-    background-color: #ffffea;
+    background-color: #faf0be;
 }
+
 
 /* ====================================================================
  * # IMAGE CAPTION SECTION
@@ -856,7 +898,7 @@ img {vertical-align: middle;}
 
 /* Slideshow container */
 .slideshow-container {
-  width: 700px;
+  max-width: 700px;
   position: relative;
   margin: auto;
   align-content: center;
@@ -908,6 +950,9 @@ img {vertical-align: middle;}
         display: block;
         overflow: hidden;
     }
+    .nav-link{
+        padding-bottom: 0;
+    }
     .intro-wrapper{
         padding-top: 60px;
     }
@@ -957,7 +1002,15 @@ img {vertical-align: middle;}
     .stand-alone-image img{
         max-width: 100%;
     }
-
+    .chart-container{
+        width: 100%;
+    }
+    .section-title{
+        left: 40px;
+    }
+    #cv-side-img{
+        display: none;
+    }
 }
 
  /* Large devices (laptops/desktops, 992px and up) */
@@ -983,6 +1036,9 @@ img {vertical-align: middle;}
         padding: 0.5em 20em;
         font-family: "Montserrat", sans-serif;
         font-weight: 300;
+    }
+    #cv-side-img{
+        display: block;
     }
 
   } 
