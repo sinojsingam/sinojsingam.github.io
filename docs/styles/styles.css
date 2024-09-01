@@ -846,6 +846,8 @@ footer {
  * -------------------------------------------------------------------- */
 
 .image-caption{
+    display: flex;
+    justify-content: center;
     margin: 0.5em 0em;
     font-size: 10pt;
     font-family: "Montserrat", sans-serif;
@@ -860,11 +862,17 @@ footer {
 
 .ext-link{
     color: var(--color-4);
-     transition:0.5s
+    transition:0.5s;
 }
 
-.ext-link:hover {color: #F06449; cursor: pointer;}
+.ext-white-link{
+    color: white;
+}
 
+.ext-link:hover {
+    color: #F06449; 
+    cursor: pointer;
+}
 
 /* ====================================================================
  * # TABLE STYLES
