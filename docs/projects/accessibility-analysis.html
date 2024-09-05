@@ -108,42 +108,49 @@
         </div>
         <div class="buffer-zones-wrapper wrapper">
             <div class="buffer-zone-item side-by-side">
-                <p class="side-text">
-                    City centers tend to be contain the most populated regions within a city and cause a larger density of built-up structures 
-                    reducing accessibility to greenery. 
-                    This decreased accessibility can negatively impact residents' quality of life, making it harder to enjoy natural spaces. 
-                    The buffer zones in the map below represents urban sprawl and shows the regions where population density is the highest, 
-                    with the outermost ring representing the least populated area and the innermost ring representing the most populated area. 
-                    By analyzing these buffer zones, we can identify the rate of urban sprawl and population density declines.
-                </p>
+                <div class="description">
+                    <h2 class="subtitle">URBAN SPRAWL</h2>
+                    <p class="side-text">
+                        City centers tend to be contain the most populated regions within a city and cause a larger density of built-up structures 
+                        reducing accessibility to greenery. 
+                        This decreased accessibility can negatively impact residents' quality of life, making it harder to enjoy natural spaces. 
+                        The buffer zones in the map below represents urban sprawl and shows the regions where population density is the highest, 
+                        with the outermost ring representing the least populated area and the innermost ring representing the most populated area. 
+                        By analyzing these buffer zones, we can identify the rate of urban sprawl and population density declines.
+                    </p>
+                </div>
                 <div id="acx" class="side-image imgDiv">
                     <img id="acx_image" src="../assets/accessibility_analysis/multiring_L.png" class="" alt="Buffer zone map">
                 </div>
             </div>
             
             <div class="buffer-zone-item side-by-side side-right">
-                <p class="side-text">
-                    The graph illustrates that for every 1 km ring traveled away from the city center, the population density per square kilometer is halved.
-                    This is a common trend in urban areas where the city center is the most densely populated region. Thus, the population density decreases 
-                    as we move away from Bézier's city center. This is a common trend since peri-urban regions often have less housing and amenities.
-                    The city center's high density may also indicate that there is low accessibility to green spaces and natural areas. Therefore, we can take 
-                    a look each buffer zone's land use and determine the proportion of urban-use for each buffer ring.
-
-
-                </p>
+                <div class="description">
+                    <h2 class="subtitle">POPULATION DENSITY TREND</h2>
+                    <p class="side-text">
+                        The graph illustrates that for every 1 km ring traveled away from the city center, the population density per square kilometer is halved.
+                        This is a common trend in urban areas where the city center is the most densely populated region. Thus, the population density decreases 
+                        as we move away from Bézier's city center. This is a common trend since peri-urban regions often have less housing and amenities.
+                        The city center's high density may also indicate that there is low accessibility to green spaces and natural areas. Therefore, we can take 
+                        a look each buffer zone's land use and determine the proportion of urban-use for each buffer ring.
+                    </p>
+                </div>
                 <div class="side-image imgDiv">
                     <img src="../assets/accessibility_analysis/pop_density_hsit.png" class="" alt="Population density">
                 </div>
             </div>
             <div class="buffer-zone-item side-by-side">
-                <p class="side-text">
-                    The proportion of urban land use in each buffer zone is shown in the graph. The graph shows that the innermost ring has the highest 
-                    proportion of continuous urban fabric, while the outermost ring has the lowest. This is a common trend in urban areas where the city center is the 
-                    most densely populated region. Expectedly, urban areas have a higher proportion of continuous urban fabric, and is the area with more public green spaces.
-                    However, are the green spaces accessible to the residents? 
-                    I analyzed the accessibility of green spaces in Béziers using buffer zones around each public green space. Additionally, I analyzed the 
-                    accessibiltiy to street trees in proportion to the population density.
-                </p>
+                <div class="description">
+                    <h2 class="subtitle">PROPORTION OF LAND USE</h2>
+                    <p class="side-text">
+                        The proportion of urban land use in each buffer zone is shown in the graph. The graph shows that the innermost ring has the highest 
+                        proportion of continuous urban fabric, while the outermost ring has the lowest. This is a common trend in urban areas where the city center is the 
+                        most densely populated region. Expectedly, urban areas have a higher proportion of continuous urban fabric, and is the area with more public green spaces.
+                        However, are the green spaces accessible to the residents? 
+                        I analyzed the accessibility of green spaces in Béziers using buffer zones around each public green space. Additionally, I analyzed the 
+                        accessibiltiy to street trees in proportion to the population density.
+                    </p>
+                </div>
                 <div class="side-image imgDiv">
                     <img src="../assets/accessibility_analysis/proportion_urban.png" class="" alt="Urban proportion">    
                 </div>
@@ -153,16 +160,20 @@
             <div class="bivariate-map side-by-side">
                 <div class="side-image imgDiv">
                     <img src="../assets/accessibility_analysis/street_trees_bivariate.png" class="" alt="Bivariate map">
+                    <p class="image-caption" style="text-align: center; align-self: center; width: 50%;">Bivariate map showing the accessibility of street trees in proportion to resident density</p>
                 </div>
                 <div class="side-text accessibility-wrapper">
-                    <p>
-                        The bivariate map shows the accessibility of street trees in Béziers. The map depicts the proportion of population density to
-                        the density of street trees. The map shows that the accessibility of street trees is lowest in the city center and increases as we move away from 
-                        the center. Interestingly, the map highlights that the most accessible street trees are located in a few suburban areas and along the coastal regions in the south.
-                        This analysis can help urban planners identify areas with low accessibility to green spaces and prioritize improvements 
-                        in these areas. Moreover, the public green spaces in Béziers are accessible to the most residential buildings, but are they accessible to all residents?
-                        <a class="ext-link" target="_blank" href="../projects/fifteen-minute-city.html">Take a look</a> at an accessibility analysis of public green spaces in Ihaste (Tartu, Estonia) to find out how GIS could aid.
-                    </p>
+                    <div class="">
+                        <h2 class="subtitle">ACCESSIBILITY TO TREES</h2>
+                        <p>
+                            The bivariate map shows the accessibility of street trees in Béziers. The map depicts the proportion of population density to
+                            the density of street trees. The map shows that the accessibility of street trees is lowest in the city center and increases as we move away from 
+                            the center. Interestingly, the map highlights that the most accessible street trees are located in a few suburban areas and along the coastal regions in the south.
+                            This analysis can help urban planners identify areas with low accessibility to green spaces and prioritize improvements 
+                            in these areas. Moreover, the public green spaces in Béziers are accessible to the most residential buildings, but are they accessible to all residents?
+                            <a class="ext-link" target="_blank" href="../projects/fifteen-minute-city.html">Take a look</a> at an accessibility analysis of public green spaces in Ihaste (Tartu, Estonia) to find out how GIS could aid.
+                        </p>
+                    </div>
                     <div class="side-image imgDiv">
                         <img src="../assets/accessibility_analysis/buffer.png" alt="">
                     </div>

@@ -92,8 +92,8 @@
             </div>
         </div>
         <div class="side-by-side wrapper">
-            <div id="workflow" class="side-image imgDiv">
-                <img src="../assets/forest/workflow.png" alt="Methodology overview">
+            <div id="workflow" class="imgDiv centered-container" >
+                <img src="../assets/forest/workflow.png" style="width:500px" alt="Methodology overview">
             </div>
             <div class="side-text">
                 <h1 class="title">Objective and methodology</h1>
@@ -127,11 +127,12 @@
         </div>
         <div class="results-wrapper wrapper" style="background-color: antiquewhite;">
             <h1 class="title">Results</h1>
-            <div class="graph-side-by-side">
+            <div class="side-by-side">
                 <div class="side-image centered-container chart-container">
-                    <canvas id="degradation-chart" max-width="300px"></canvas>
+                    <canvas id="degradation-chart"></canvas>
                 </div>
-                <div class="side-text">
+                <div class="side-text description">
+                    <h2 class="subtitle">FRAGMENTATION INDICES</h2>
                     <p>The resulting graph distinguishes forested parcels from non-forested ones. The decrease in
                         parcel area is accompanied by fragmentation into several small patches. Thus, the forested
                         areas tend to decrease and fragment forested areas, while non-forested areas tend to
@@ -147,26 +148,44 @@
                 </div>
             </div>
         </div>
-        <div class="graph-side-by-side wrapper" style="background-color: antiquewhite; padding-bottom: 2em;">
+        <div class="wrapper" style="background-color: antiquewhite; padding-bottom: 2em;">
             <div class="side-text">
-                <h1 class="title">Validation Grid Analysis for Classifier Performance Evaluation</h1>
-                <div class="imgDiv centered-container">
-                    <img id="grid-points-map" src="../assets/forest/gridpoints.png" alt="">
+                <div class="side-by-side side-right">
+                    <div>
+                        <h1 class="title">Validation Grid Analysis for Classifier Performance Evaluation</h1>
+                        <p class="">Throughout the 87 points used for the grid, all
+                            points that were validated not to be degraded
+                            were correctly predicted to be forest. However,
+                            the more the area became deforested, the
+                            lower the accuracy of the classified maps.
+                        </p>
+                    </div>
+                    <div class="imgDiv">
+                        <img id="grid-points-map" src="../assets/forest/gridpoints.png" alt="map validation grid">
+                    </div>
                 </div>
-                <p class="text">Throughout the 87 points used for the grid, all
-                    points that were validated not to be degraded
-                    were correctly predicted to be forest. However,
-                    the more the area became deforested, the
-                    lower the accuracy of the classified maps.</p>
             </div>
             <div class="side-image validationGraph">
-                <h1 class="title">Validation measurements</h1>
-                <p class="text">The classification results show a decreasing
-                    trend, where 2005 (99% accuracy) had the
-                    highest accuracy, and 2011 had the lowest
-                    (72% accuracy).</p>
-                <div class="centered-container chart-container">
-                    <canvas id="validation-chart"></canvas>
+                <div class="side-by-side">
+                    <div class="description">
+                        <h1 class="title">Validation measurements</h1>
+                        <p class="text">The classification results show a decreasing
+                            trend, where 2005 (99% accuracy) had the
+                            highest accuracy, and 2011 had the lowest
+                            (72% accuracy).
+                            However, these results are open to debate. The year 2010 presented atypical results due to
+                            classification issues encountered with satellite image analysis. Difficulties distinguishing
+                            between bare soil and agricultural land led to their amalgamation into a single category,
+                            enhancing overall classification accuracy. This consolidation was substantiated by validation
+                            processes, which confirmed increased precision when these two categories were
+                            combined. However, this did not resolve all issues for 2010, where some non-forest areas
+                            were mistakenly classified as forest.
+                        </p>
+                    </div>
+                    <div class="side-image chart-container" style="justify-content: end;">
+                        <canvas class="" id="validation-chart"></canvas>
+                    </div>
+
                 </div>
             </div>
         </div>
