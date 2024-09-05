@@ -971,6 +971,9 @@ img {vertical-align: middle;}
 .description{
     width: 50%;
 }
+#workflow-img{
+    width: 500px;
+}
 
 /* ====================================================================
  * # MOBILE STYLES
@@ -1034,7 +1037,7 @@ img {vertical-align: middle;}
         max-width: 100%;
     }
     .chart-container{
-        width: 500px;
+        width: 100%;
     }
     .section-title{
         left: 40px;
@@ -1056,6 +1059,9 @@ img {vertical-align: middle;}
         width: 300px;
     }
     .description{
+        width: 100%;
+    }
+    #workflow-img{
         width: 100%;
     }
 }
