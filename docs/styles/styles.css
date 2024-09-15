@@ -33,8 +33,11 @@
 .text{
     font-family: "Montserrat", sans-serif;
     font-weight: 300;
-    text-align: justify;
     align-content: center;
+}
+.bold{
+    font-weight: 400;
+    color: inherit;
 }
 .color-aliceblue {
     color: aliceblue;
@@ -140,7 +143,6 @@ white-space: pre;
 
 .side-text{
     margin: 0;
-    text-align: justify;
     overflow: hidden;
 }
 .side-right{
@@ -171,9 +173,91 @@ white-space: pre;
     width: 100%;
 }
 
+/* ====================================================================
+ * # Welcome text
+ * -------------------------------------------------------------------- */
+#rolodex-container{
+    position: relative;
+    width: 100%;
+    font-size: 40px;
+    padding: .5em 0px;
+}
+#rolodex-text{
+    font-family: "Poiret One", sans-serif;
+}
 
+.rotatingText {
+    font-style: italic;
+    font-size: 20px;
+    text-align: center;
+  }
+  
+  .rotatingText-item {
+    font-style: normal;
+    font-weight: 700;
+    left: 0;
+    margin-bottom: 0;
+    opacity: 0;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: .5%;
+  }
+  
+  .rotatingText-item:nth-of-type(1) {
+    animation-name: slideUp;
+    animation-duration: 1.5s;
+  }
+  
+  .rotatingText-item:nth-of-type(2) {
+    animation-name: slideUp;
+    animation-duration: 1.5s;
+    animation-delay: 1.75s;
+    
+  }
+  .rotatingText-item:nth-of-type(3) {
+    animation-name: slideUp;
+    animation-duration: 1.5s;
+    animation-delay: 3.3s;
+    
+  }
 
+  .rotatingText-item:nth-of-type(4) {
+    animation-name: rotate-last;
+    animation-duration: 1.5s;
+    animation-delay: 4.5s;
+    animation-fill-mode: forwards;
+  }
+  
 
+  @keyframes slideUp {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, 50px, 0);
+    }
+    20%, 80% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+    100% {
+        opacity: 0;
+        transform: translate3d(0, -25px, 0);
+
+  }
+}
+
+  
+  @keyframes rotate-last {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, 50px, 0);
+    }
+    
+    50%, 100% {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
 
 /* ====================================================================
  * # INTRODUCTION
@@ -211,6 +295,7 @@ white-space: pre;
 #s-profile{
     height: auto;
     background-color: var(--color-1);
+    padding-top: 3.5em;
     padding-bottom: 3.5em;
     position: relative;
 }
@@ -221,6 +306,7 @@ white-space: pre;
 }
 .profile-title{
     padding: 1em;
+    align-content: center;
 }
 
 /* ====================================================================
@@ -777,10 +863,13 @@ mark{
  * -------------------------------------------------------------------- */
 footer {
     font-family: 'Courier New', Courier, monospace;
-    background-color: var(--color-6);
+    background-color: var(--color-2-divider);
     padding: 3em 0em 5em 0em;
     font-size: 10pt;
     text-align: center;
+}
+footer > p{
+    font-size: 8pt;
 }
 .footer-links{
     padding: 0.5em 1em;
@@ -792,7 +881,7 @@ footer {
     display: flex;
     flex-direction: row;
     align-items: center;
-    padding: 2em 0em;
+    padding: 2em 2.5em;
     text-align: left;
     gap: 5em;
 }
@@ -804,18 +893,17 @@ footer {
     padding: 1em 0em;
 }
 #eu-logo{
-    height: 15vh;
+    height: 10vh;
 }
 #gem-desc{
-    padding-left: 0.5em; 
+    padding-left: 15px;
     justify-self: center; 
     align-self: center;
     text-align: justify;
+    font-size: 10pt;
+    width: 40vw;
 }
-#uclouvain{
-    height: 10vh;
-}
-#tartu, #itc{
+#tartu, #itc,#uclouvain{
     width: 7vw;
 }
 .eu-container{
@@ -1016,12 +1104,12 @@ img {vertical-align: middle;}
     }
     
     #eu-logo{
-        max-height: 70px;
+        max-height: 50px;
     }
-    #uclouvain{
-       max-height: 50px;
+    footer > p {
+        font-size: 8pt;
     }
-    #tartu, #itc{
+    #tartu, #itc,#uclouvain{
         width: 50px;
     }
     .tcc-separate{
@@ -1063,6 +1151,10 @@ img {vertical-align: middle;}
     }
     #workflow-img{
         width: 100%;
+    }
+    #gem-desc{
+        width: 100%;
+        font-size: 9px;
     }
 }
 
