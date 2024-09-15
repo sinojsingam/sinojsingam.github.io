@@ -18,7 +18,9 @@
 }
 .positium-logo{
     position: absolute;
-    top: 80%;
-    width: 32%;
-    left: 64%;
+    bottom: 0;
+    left: 0;
+}
+.positium-logo img{
+    width: 150px;
 }

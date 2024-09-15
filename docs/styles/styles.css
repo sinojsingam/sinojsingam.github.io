@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poiret+One&display=swap');
 /* // <uniquifier>: Use a unique and descriptive class name
 // <weight>: Use a value from 100 to 900 */
-
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
 .poiret-one-regular {
     font-family: "Poiret One", sans-serif;
     font-weight: 400;
@@ -14,6 +14,11 @@
   font-optical-sizing: auto;
   font-weight: 300;
   font-style: normal;
+}
+.tajawal-light {
+    font-family: "Tajawal", system-ui;
+    font-weight: 200;
+    font-style: normal;
 }
 .subtitle{
     font-family: "Poiret One", sans-serif;
@@ -149,11 +154,11 @@ white-space: pre;
     flex-direction: row-reverse;
 }
 
-.side-image img{
+/* .side-image img{
     width: 100%;
     height: auto;
     max-height: 100%;
-}
+} */
 
 #time-series{
     max-width: 70vw;
@@ -194,7 +199,6 @@ white-space: pre;
   
   .rotatingText-item {
     font-style: normal;
-    font-weight: 700;
     left: 0;
     margin-bottom: 0;
     opacity: 0;
@@ -279,7 +283,9 @@ white-space: pre;
     flex-direction: column;
     align-items: center;
     text-align: center;
+    padding-top: 60px;
 }
+
 .intro-wrapper h1{
     font-family: "Poiret One", sans-serif;
     font-size: 18pt;
@@ -486,14 +492,17 @@ white-space: pre;
 
 .navbar {
     margin-top: 0;
+    position: fixed;
     font-family: "Poirot One", sans-serif;
+    z-index: 99999;
+    width: 100%;
     /* animation: slideInFromTop 4.5s ease-out forwards; */
     
 }
 .nav-wrapper{
     display: flex;
     justify-content: flex-start;
-    background-color: #c5c5c558;
+    background-color: #e9e9e9;
     box-shadow: inset 0px 0px 0px 1px rgba(103, 103, 103, 0.083);
     border-bottom: var(--color-1) 1px solid;
     padding: 0.5em 0em 0.1em 0em;
@@ -864,11 +873,11 @@ mark{
 footer {
     font-family: 'Courier New', Courier, monospace;
     background-color: var(--color-2-divider);
-    padding: 3em 0em 5em 0em;
+    padding: 3em 0em 1em 0em;
     font-size: 10pt;
     text-align: center;
 }
-footer > p{
+footer > p {
     font-size: 8pt;
 }
 .footer-links{
@@ -938,6 +947,9 @@ footer > p{
 }
 #resume-intro{
     background-color: #faf0be;
+}
+.imgSize{
+    max-width: 500px;
 }
 
 
@@ -1063,6 +1075,7 @@ img {vertical-align: middle;}
     width: 500px;
 }
 
+
 /* ====================================================================
  * # MOBILE STYLES
  * -------------------------------------------------------------------- */
@@ -1078,9 +1091,7 @@ img {vertical-align: middle;}
     .nav-link{
         padding-bottom: 0;
     }
-    .intro-wrapper{
-        padding-top: 60px;
-    }
+    
 
     .wrapper{
         padding: 0.5em 2em;
@@ -1156,6 +1167,13 @@ img {vertical-align: middle;}
         width: 100%;
         font-size: 9px;
     }
+    .imgSize{
+        width: 100%;
+    }
+    .side-text, .side-image {display: block};
+    .s-container{
+        display: block;
+    }
 }
 
  /* Large devices (laptops/desktops, 992px and up) */
@@ -1208,5 +1226,6 @@ img {vertical-align: middle;}
     .flood-map-div{
         width: 500px;
     }
+    
 
 } 

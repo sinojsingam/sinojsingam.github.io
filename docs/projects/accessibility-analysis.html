@@ -76,7 +76,7 @@
 
     <div id="">
         <div id="acc-intro" class="acc-intro-wrapper wrapper">
-            <div  class=" intro-wrapper">
+            <div  class="intro-wrapper">
                 <div>
                     <h1 class="welcome-text-section">Accessibility analysis</h1>
                 </div>
@@ -120,7 +120,7 @@
                     </p>
                 </div>
                 <div id="acx" class="side-image imgDiv">
-                    <img id="acx_image" src="../assets/accessibility_analysis/multiring_L.png" class="" alt="Buffer zone map">
+                    <img id="acx_image" class="imgSize" src="../assets/accessibility_analysis/multiring_L.png" class="" alt="Buffer zone map">
                 </div>
             </div>
             
@@ -136,7 +136,7 @@
                     </p>
                 </div>
                 <div class="side-image imgDiv">
-                    <img src="../assets/accessibility_analysis/pop_density_hsit.png" class="" alt="Population density">
+                    <img class="imgSize" src="../assets/accessibility_analysis/pop_density_hsit.png" class="" alt="Population density">
                 </div>
             </div>
             <div class="buffer-zone-item side-by-side">
@@ -152,30 +152,41 @@
                     </p>
                 </div>
                 <div class="side-image imgDiv">
-                    <img src="../assets/accessibility_analysis/proportion_urban.png" class="" alt="Urban proportion">    
+                    <img class="imgSize" src="../assets/accessibility_analysis/proportion_urban.png" class="" alt="Urban proportion">    
                 </div>
             </div>
         </div>
         <div class="bivariate-wrapper wrapper">
-            <div class="bivariate-map side-by-side">
-                <div class="side-image imgDiv">
-                    <img src="../assets/accessibility_analysis/street_trees_bivariate.png" class="" alt="Bivariate map">
-                    <p class="image-caption" style="text-align: center; align-self: center; width: 50%;">Bivariate map showing the accessibility of street trees in proportion to resident density</p>
-                </div>
+            <div class="">
                 <div class="side-text accessibility-wrapper">
-                    <div class="">
-                        <h2 class="subtitle">ACCESSIBILITY TO TREES</h2>
-                        <p>
-                            The bivariate map shows the accessibility of street trees in Béziers. The map depicts the proportion of population density to
-                            the density of street trees. The map shows that the accessibility of street trees is lowest in the city center and increases as we move away from 
-                            the center. Interestingly, the map highlights that the most accessible street trees are located in a few suburban areas and along the coastal regions in the south.
-                            This analysis can help urban planners identify areas with low accessibility to green spaces and prioritize improvements 
-                            in these areas. Moreover, the public green spaces in Béziers are accessible to the most residential buildings, but are they accessible to all residents?
-                            <a class="ext-link" target="_blank" href="../projects/fifteen-minute-city.html">Take a look</a> at an accessibility analysis of public green spaces in Ihaste (Tartu, Estonia) to find out how GIS could aid.
-                        </p>
+                    <div class="side-by-side">
+                        <div>
+                            <h2 class="subtitle">ACCESSIBILITY TO TREES</h2>
+                            <p>
+                                The bivariate map shows the accessibility of street trees in Béziers. The map depicts the proportion of population density to
+                                the density of street trees. The map shows that the accessibility of street trees is lowest in the city center and increases as we move away from 
+                                the center. Interestingly, the map highlights that the most accessible street trees are located in a few suburban areas and along the coastal regions in the south.
+                                This analysis can help urban planners identify areas with low accessibility to green spaces and prioritize improvements 
+                                in these areas.
+                            </p>
+                        </div>
+                        <div class="side-image imgDiv">
+                            <img class="imgSize" src="../assets/accessibility_analysis/street_trees_bivariate.png" class="" alt="Bivariate map">
+                            <p class="image-caption" style="text-align: center; align-self: center; width: 50%;">Bivariate map showing the accessibility of street trees in proportion to resident density</p>
+                        </div>
                     </div>
-                    <div class="side-image imgDiv">
-                        <img src="../assets/accessibility_analysis/buffer.png" alt="">
+                    <div class="side-by-side side-right">
+                        <div>
+                            <h2 class="subtitle">PARK ACCESSIBILITY</h2>
+                            <p>
+                                When I created a 500-m buffer around public green spaces in Béziers, their accessibility to residents in the city center could be analyzed. 
+                                The public green spaces in Béziers are seen to be accessible to the most residential buildings, but are they accessible to all residents?
+                                <a class="ext-link" target="_blank" href="../projects/fifteen-minute-city.html">Take a look</a> at an accessibility analysis of public green spaces in Ihaste (Tartu, Estonia) to find out how GIS could aid.
+                            </p>
+                        </div>
+                        <div class="imgDiv">
+                            <img class="imgSize" src="../assets/accessibility_analysis/buffer.png" alt="buffer map">
+                        </div>
                     </div>
                 </div>
             </div>
@@ -187,9 +198,9 @@
     <script src="../scripts/main.js"></script>
     <footer>
         <div class="footer-links">
-            <a class="ext-link" href="./index.html">Home</a>
+            <a class="ext-link" href="../../index.html">Home</a>
             <span>|</span>
-            <a class="ext-link" href="./contact.html">Contact</a>
+            <a class="ext-link" href="../../contact.html">Contact</a>
         </div>
         <p>&copy; Copyright 2024. Proudly built and designed by me.</p>
         <div class="footer-logos">
