@@ -39,6 +39,7 @@
     font-family: "Montserrat", sans-serif;
     font-weight: 300;
     align-content: center;
+    line-height: var(--line-spacing);
 }
 .bold{
     font-weight: 400;
@@ -62,6 +63,7 @@
     --color-text-light: #36382ee7;
     /* HEIGHT OF SECTIONS */
     --intro-height: 18em;
+    --line-spacing: 1.5;
 }
 /* ====================================================================
  * # CSS RESET
@@ -149,6 +151,7 @@ white-space: pre;
 .side-text{
     margin: 0;
     overflow: hidden;
+    line-height: var(--line-spacing);
 }
 .side-right{
     flex-direction: row-reverse;
@@ -211,6 +214,7 @@ white-space: pre;
   .rotatingText-item:nth-of-type(1) {
     animation-name: slideUp;
     animation-duration: 1.5s;
+    animation-delay: 0.2s;
   }
   
   .rotatingText-item:nth-of-type(2) {
@@ -443,7 +447,7 @@ white-space: pre;
     padding: 1em 1em 1em 2em;
 }
 .ach-img{
-    height: 70px;
+    height: 50px;
 }
 .ach-title{
     font-family: "Poiret One", sans-serif;
@@ -912,8 +916,11 @@ footer > p {
     font-size: 10pt;
     width: 40vw;
 }
-#tartu, #itc,#uclouvain{
-    width: 7vw;
+#tartu, #itc{
+    width: 50px;
+}
+#uclouvain{
+    width: 30px;
 }
 .eu-container{
     display: flex; 
@@ -1120,8 +1127,11 @@ img {vertical-align: middle;}
     footer > p {
         font-size: 8pt;
     }
-    #tartu, #itc,#uclouvain{
-        width: 50px;
+    #tartu, #itc{
+        width: 40px;
+    }
+    #uclouvain{
+        width: 30px;
     }
     .tcc-separate{
         display: none;
