@@ -100,8 +100,8 @@ function handleImageLoading(imgDiv) {
   loading_screen.append(loading_cont);
   loading_cont.append(loader);
 
+  //Buffering of images
   function loaded() {
-    console.log('buffer map loaded');
     loading_screen.style.opacity = 0;
     img.style.opacity = 1;
     loader.style.display = "none";
@@ -114,7 +114,7 @@ function handleImageLoading(imgDiv) {
       alert('error');
     });
   }
-  // !!!!!Set a timeout to test when loading screen appears
+  //!!!!!Set a timeout to test when loading screen appears!!!
   // setTimeout(function() {
   //   if (img.complete) {
   //     loaded();
