@@ -60,8 +60,10 @@
 }
 .info-content{
     display: grid;
-    grid-template-columns: 0.5fr 2fr;
+    grid-template-columns: 0.5fr 1fr 0.75fr;
+  
 }
+#map { height: 180px; }
 
 .info, .info-text{
     display: inline;

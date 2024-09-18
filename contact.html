@@ -7,6 +7,9 @@
     <title>Contact – Sinoj's ePortfolio</title>
     <link rel="stylesheet" href="./docs/styles/styles.css">
     <link rel="stylesheet" href="./docs/styles/contactStyles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""/>
 </head>
 <body>
     <!-- navbar-->
@@ -90,12 +93,12 @@
             <div class="s-container info-container">
                 <div class="info-title title">Let's get in touch 🖋️</div>
                 <div class="info-content title">
-                    <div class="link-wrapper">
+                    <div class="link-wrapper info-item1">
                         <div class="social-network-logo linkedin"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/sinojsingam"><image src="./docs/assets/icons/linkedin.svg" class="grey-color-filter"></image></a></div>
                         <div class="social-network-logo github"><a target="_blank" rel="noopener noreferrer" href="https://github.com/sinojsingam"><image src="./docs/assets/icons/github.svg" class="grey-color-filter"></image></a></div>
                         <div class="social-network-logo instagram"><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/sinojsingam/"><image src="./docs/assets/icons/instagram.svg" class="grey-color-filter"></image></a></div>
                     </div>
-                    <div class="info-wrapper">
+                    <div class="info-wrapper info-item2">
                         <div class="info-item">
                             <h2 class="info text">Email:</h2>
                             <p class="info-text text"><a class="ext-link" target="_blank" href="mailto:sinoj.singam@gmail.com">sinoj.singam@gmail.com</a></p>
@@ -104,7 +107,7 @@
                         </div>
                         <div class="info-item">
                             <h2 class="info text">Address:</h2>
-                            <p class="info-text text">Ottignies-Louvain-la-Neuve 1348, Walloon Region, Belgium</p>
+                            <p class="info-text text">Fehmarn, Germany</p>
                         </div>
                         <div class="info-item">
                             <h2 class="info text">Date of Birth:</h2>
@@ -118,6 +121,9 @@
                             <h2 class="info text">Nationality:</h2>
                             <p class="info-text text">Sri Lankan</p>
                         </div>
+                    </div>
+                    <div class="info-item3">
+                        <div id="map"></div>
                     </div>
                 </div>
             </div>
@@ -159,7 +165,11 @@
 
         <!-- Scripts -->
     <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""></script>
     <script src="./docs/scripts/main.js"></script>
+    <script src="./docs/scripts/contact.js"></script>
     <footer>
         <div class="footer-links">
             <a class="ext-link" href="./index.html">Home</a>
