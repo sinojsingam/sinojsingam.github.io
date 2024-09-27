@@ -653,7 +653,7 @@ white-space: pre;
     max-height: calc(100vh - 9rem);
     top: 0;
     overflow: hidden;
-    z-index: 10;
+    z-index: 99999;
 }
 
 .mobile-nav{
@@ -1098,10 +1098,8 @@ img {vertical-align: middle;}
     .nav-link{
         padding-bottom: 0;
     }
-    
-
     .wrapper{
-        padding: 0.5em 2em;
+        padding: 0.5em 1em;
         font-family: "Montserrat", sans-serif;
         font-weight: 300;
     }
