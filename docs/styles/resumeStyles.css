@@ -207,10 +207,6 @@
     background: conic-gradient(#F06449 0% 100%, lightgrey 0% 100%);
 }
 
-.slideshow-container {
-    max-height: 560px;
-}
-
 .slideshow-container img {
     width: 10%;
     height: auto;

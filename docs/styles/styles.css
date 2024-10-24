@@ -45,6 +45,10 @@
     font-weight: 400;
     color: inherit;
 }
+.bold-title{
+    font-weight: 1000;
+    color: inherit;
+}
 .color-aliceblue {
     color: aliceblue;
 }
