@@ -47,7 +47,7 @@
     width: 100%;
 }
 footer{
-    margin-top: 2em;
+    margin-top: 5em;
 }
 
 @media only screen and (min-width: 1200px) {
@@ -63,7 +63,9 @@ footer{
         width: 40%;
         margin-top: 2em;
     }
-    
+    footer{
+        margin-top: 0em;
+    }
     
 }
 #prompt-text{
