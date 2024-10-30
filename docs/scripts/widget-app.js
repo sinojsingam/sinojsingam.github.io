@@ -1,4 +1,3 @@
-// Positium Task Assignment
 // Author: Sinoj Kokulasingam
 // Date: 29.10.2024
 // Description: This is the main script file that contains the ESRI JS SDK code to display the map and the charts.

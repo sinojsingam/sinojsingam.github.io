@@ -885,7 +885,8 @@ mark{
  * -------------------------------------------------------------------- */
 footer {
     font-family: 'Courier New', Courier, monospace;
-    background-color: var(--color-2-divider);
+    background-color: #f8f9fa;
+    border-top: 1px solid #e9ecef;
     padding: 3em 0em 1em 0em;
     font-size: 10pt;
     text-align: center;
@@ -942,6 +943,9 @@ footer > p {
 
 #acc-intro{
     background-color: rgb(236, 161, 161);
+}
+#widget-intro{
+    background-color: rgb(203, 238, 202);
 }
 #flood-intro{
     background-color: rgb(210, 252, 254);
