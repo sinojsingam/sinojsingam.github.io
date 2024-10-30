@@ -1,8 +1,14 @@
-var map = L.map('map').setView([54.4381, 11.1951], 13);
 
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 9,
-    attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-}).addTo(map);
+const x = 54.4381
+const y = 11.1951
+var map = L.map('map').setView([x,y], 7);
 
-var marker = L.marker([54.4381, 11.1951]).addTo(map);
+var osmBaseLayer = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_labels_under/{z}/{x}/{y}{r}.png', {
+	attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+	subdomains: 'abcd',
+	maxZoom: 10,
+    minZoom: 2
+});
+osmBaseLayer.addTo(map);
+
+var marker = L.marker([x,y]).bindPopup('Willing to relocate').addTo(map);

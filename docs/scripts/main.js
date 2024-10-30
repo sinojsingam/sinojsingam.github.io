@@ -134,27 +134,36 @@ imgDivs.forEach(handleImageLoading);
 // Copy email to clipboard
 
 // The email you want to copy
-const copyButton = document.getElementById('copyButton');
-const successIcon = document.getElementById('successIcon');
+try {
+  const copyButton = document.getElementById('copyButton');
+  const successIcon = document.getElementById('successIcon');
+  // const email = document.getElementById('email').textContent;
+} catch (error) {
+  console.error('no copy button found');
+}
 const email = "sinoj.singam@gmail.com";
 let timeoutId;
 
-copyButton.addEventListener('click', function() {
-  // Copy email to clipboard
-  navigator.clipboard.writeText(email).then(() => {
-      // Show success icon and hide copy button
-      copyButton.classList.add('hidden');
-      successIcon.classList.remove('hidden');
-
-      // Clear any existing timeout to prevent multiple timers
-      if (timeoutId) clearTimeout(timeoutId);
-
-      // Revert back to original icon after 10 seconds
-      timeoutId = setTimeout(() => {
-          successIcon.classList.add('hidden');
-          copyButton.classList.remove('hidden');
-      }, 10000);
-  }).catch(err => {
-      console.error('Failed to copy email: ', err);
+try{
+  
+  copyButton.addEventListener('click', function() {
+    // Copy email to clipboard
+    navigator.clipboard.writeText(email).then(() => {
+        // Show success icon and hide copy button
+        copyButton.classList.add('hidden');
+        successIcon.classList.remove('hidden');
+        // Clear any existing timeout to prevent multiple timers
+        if (timeoutId) clearTimeout(timeoutId);
+        // Revert back to original icon after 10 seconds
+        timeoutId = setTimeout(() => {
+            successIcon.classList.add('hidden');
+            copyButton.classList.remove('hidden');
+        }, 3000);
+    }).catch(err => {
+        console.error('Failed to copy email: ', err);
+    });
   });
-});
+
+} catch (error) {
+  console.error('Copy button ignored');
+}

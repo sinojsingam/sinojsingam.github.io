@@ -14,9 +14,6 @@
 .copy_btn{
     cursor: pointer;
 }
-.copy_btn:hover {
-    width: 23px;
-}
 .hidden {
     display: none;
 }
