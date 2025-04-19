@@ -1,6 +1,8 @@
 
-const x = 58.3780
-const y = 26.7290
+const x = 53.2313
+const y = 7.46519
+
+
 var map = L.map('map').setView([x,y], 6);
 
 var osmBaseLayer = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_labels_under/{z}/{x}/{y}{r}.png', {
