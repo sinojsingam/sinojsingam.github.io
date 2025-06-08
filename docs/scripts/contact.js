@@ -13,4 +13,4 @@ var osmBaseLayer = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/vo
 });
 osmBaseLayer.addTo(map);
 
-var marker = L.marker([x,y]).bindPopup('Currently in Tartu, willing to relocate').addTo(map);
+var marker = L.marker([x,y]).bindPopup('Leer (Ostfriesland)').addTo(map);
