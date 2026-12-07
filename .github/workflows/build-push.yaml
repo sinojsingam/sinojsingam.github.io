@@ -2,8 +2,7 @@ name: Build and push portfolio
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}
